@@ -1,0 +1,954 @@
+[gd_scene format=3 uid="uid://bfqet0arjjmvp"]
+
+[ext_resource type="Texture2D" uid="uid://d2qmjobiunou4" path="res://sprites/431.png" id="1_5ywfr"]
+[ext_resource type="Script" uid="uid://dga6d160nl1j0" path="res://source/Settings.gd" id="1_wpx5s"]
+[ext_resource type="Texture2D" uid="uid://dke1q23ksjto3" path="res://sprites/440.png" id="2_xdk28"]
+[ext_resource type="Texture2D" uid="uid://wkjckta74sy" path="res://sprites/441.png" id="3_wpx5s"]
+[ext_resource type="Texture2D" uid="uid://blqrspadyg8wg" path="res://sprites/442.png" id="4_6s6ao"]
+[ext_resource type="Script" uid="uid://c16hd5f3x5bhm" path="res://source/FreddyMenuAnimation.gd" id="5_hjngu"]
+[ext_resource type="Shader" uid="uid://bwrg15sgvbea3" path="res://shaders/Add.gdshader" id="6_fvh5a"]
+[ext_resource type="Texture2D" uid="uid://ckg24s3bo6klt" path="res://sprites/12.png" id="7_4a8s2"]
+[ext_resource type="Texture2D" uid="uid://c2wmcsttuwdh0" path="res://sprites/13.png" id="8_f5jab"]
+[ext_resource type="Texture2D" uid="uid://64grk88dgtuu" path="res://sprites/14.png" id="9_5aam8"]
+[ext_resource type="Texture2D" uid="uid://kwrbyrff2rk8" path="res://sprites/15.png" id="10_08885"]
+[ext_resource type="Texture2D" uid="uid://bflx3f88phjd7" path="res://sprites/16.png" id="11_7shpc"]
+[ext_resource type="Texture2D" uid="uid://b011ruiy3sqya" path="res://sprites/17.png" id="12_pk14i"]
+[ext_resource type="Texture2D" uid="uid://b38iu2d1d51i6" path="res://sprites/18.png" id="13_v0q23"]
+[ext_resource type="Texture2D" uid="uid://dmiivlhobd8yu" path="res://sprites/20.png" id="14_nvm6s"]
+[ext_resource type="Texture2D" uid="uid://c2onr45akansm" path="res://sprites/430.png" id="15_lsq1j"]
+[ext_resource type="Texture2D" uid="uid://dgqly11pfsdf1" path="res://sprites/434.png" id="16_f1k54"]
+[ext_resource type="Texture2D" uid="uid://d2ds5wi4rcjlj" path="res://sprites/435.png" id="17_y4e5d"]
+[ext_resource type="Texture2D" uid="uid://bpqkialmvexyx" path="res://sprites/436.png" id="18_udfly"]
+[ext_resource type="Texture2D" uid="uid://jxp87ba2ytwj" path="res://sprites/437.png" id="19_yqpv3"]
+[ext_resource type="Texture2D" uid="uid://csvwv7a1mwh6v" path="res://sprites/438.png" id="20_1qqwx"]
+[ext_resource type="Texture2D" uid="uid://djci1viwfnbdy" path="res://sprites/439.png" id="21_0ur4o"]
+[ext_resource type="FontFile" uid="uid://dhyvumrn43gub" path="res://Consolas.ttf" id="22_xdk28"]
+[ext_resource type="Texture2D" uid="uid://dnnlbtd4bgrng" path="res://resources/shop/background.png" id="24_f5jab"]
+[ext_resource type="Texture2D" uid="uid://dkrbuf1shhpy8" path="res://references/AySRy9m.webp" id="25_5aam8"]
+[ext_resource type="Texture2D" uid="uid://b4h2oy7avtf6u" path="res://resources/shop/buttonL.png" id="26_08885"]
+[ext_resource type="Texture2D" uid="uid://cv4rhh7u43vnh" path="res://resources/shop/buttonM.png" id="27_7shpc"]
+[ext_resource type="Texture2D" uid="uid://bjt3svgj3kltd" path="res://resources/shop/buttonR.png" id="28_pk14i"]
+[ext_resource type="AudioStream" uid="uid://c7g6gjwv10i0g" path="res://sounds/ColdPresc B.wav" id="29_5aam8"]
+[ext_resource type="Texture2D" uid="uid://ces6w2m8ffvob" path="res://resources/shop/freddyshop.png" id="29_lsq1j"]
+[ext_resource type="AudioStream" uid="uid://20hb7yolsihr" path="res://sounds/blip3.wav" id="30_08885"]
+[ext_resource type="Texture2D" uid="uid://7thepxeplgls" path="res://resources/shop/bonnieshop.png" id="30_f1k54"]
+[ext_resource type="Texture2D" uid="uid://dhrnnlq7wv1mh" path="res://resources/shop/chicashop.png" id="31_y4e5d"]
+[ext_resource type="Texture2D" uid="uid://wqisnyeqixdo" path="res://resources/shop/foxyshop.png" id="32_udfly"]
+[ext_resource type="Texture2D" uid="uid://dwlo4jhxtotcy" path="res://resources/shop/cheatsshop.png" id="33_yqpv3"]
+[ext_resource type="Texture2D" uid="uid://dhbdf54hw0igk" path="res://resources/shop/buttonfalse.png" id="34_164u3"]
+[ext_resource type="Texture2D" uid="uid://cxuxm2wa1hkbc" path="res://resources/shop/buttontrue.png" id="35_a1e7k"]
+[ext_resource type="AudioStream" uid="uid://dg6pfjeenymlc" path="res://resources/setoption.wav" id="36_f1k54"]
+[ext_resource type="Texture2D" uid="uid://dtry4xt5he2gq" path="res://sprites/4.png" id="37_0ur4o"]
+[ext_resource type="Texture2D" uid="uid://c0873014sc1uv" path="res://sprites/6.png" id="38_43t2q"]
+[ext_resource type="Texture2D" uid="uid://3klb8ub3n2jb" path="res://sprites/8.png" id="39_164u3"]
+[ext_resource type="Texture2D" uid="uid://dbsl2rm8qj1dj" path="res://sprites/9.png" id="40_a1e7k"]
+[ext_resource type="Texture2D" uid="uid://c0uwt50nkemcg" path="res://sprites/10.png" id="41_7sgu4"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_43t2q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5ywfr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_xdk28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wpx5s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_6s6ao")
+}],
+"loop": true,
+"name": &"Main",
+"speed": 5.0
+}]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_164u3"]
+shader = ExtResource("6_fvh5a")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a1e7k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_4a8s2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_f5jab")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5aam8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_08885")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7shpc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pk14i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_v0q23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_nvm6s")
+}],
+"loop": true,
+"name": &"default",
+"speed": 60.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7sgu4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_lsq1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_f1k54")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_y4e5d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_udfly")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_yqpv3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_1qqwx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_0ur4o")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_wpx5s"]
+font = ExtResource("22_xdk28")
+font_size = 48
+
+[sub_resource type="LabelSettings" id="LabelSettings_f1k54"]
+font = ExtResource("22_xdk28")
+font_size = 48
+
+[sub_resource type="LabelSettings" id="LabelSettings_y4e5d"]
+font = ExtResource("22_xdk28")
+font_size = 48
+
+[sub_resource type="LabelSettings" id="LabelSettings_lsq1j"]
+font = ExtResource("22_xdk28")
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_5aam8"]
+font = ExtResource("22_xdk28")
+font_size = 48
+
+[sub_resource type="LabelSettings" id="LabelSettings_xdk28"]
+font = ExtResource("22_xdk28")
+font_size = 48
+
+[sub_resource type="LabelSettings" id="LabelSettings_1qqwx"]
+font = ExtResource("22_xdk28")
+font_size = 20
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_10s6t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34_164u3")
+}],
+"loop": true,
+"name": &"Off",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("35_a1e7k")
+}],
+"loop": true,
+"name": &"On",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_f5jab"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Unlocks:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Unlocks:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_5aam8"]
+resource_name = "UnlocksFadeIn"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Unlocks:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Unlocks:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_08885"]
+resource_name = "UnlocksFadeOut"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Unlocks:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Unlocks:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_08885"]
+_data = {
+&"RESET": SubResource("Animation_f5jab"),
+&"UnlocksFadeIn": SubResource("Animation_5aam8"),
+&"UnlocksFadeOut": SubResource("Animation_08885")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gg62q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37_0ur4o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_43t2q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_164u3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_a1e7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_7sgu4")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"default",
+"speed": 30.0
+}]
+
+[node name="Settings" type="Node2D" unique_id=1835161779]
+script = ExtResource("1_wpx5s")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2062100508]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
+[node name="FreddyMenu" type="AnimatedSprite2D" parent="." unique_id=1247591343]
+position = Vector2(640, 360)
+sprite_frames = SubResource("SpriteFrames_43t2q")
+animation = &"Main"
+script = ExtResource("5_hjngu")
+
+[node name="TwitchRest" type="Timer" parent="FreddyMenu" unique_id=134300683]
+one_shot = true
+
+[node name="TwitchTime" type="Timer" parent="FreddyMenu" unique_id=21340444]
+wait_time = 0.07
+one_shot = true
+
+[node name="Fade" type="Timer" parent="FreddyMenu" unique_id=373388493]
+wait_time = 0.5
+autostart = true
+
+[node name="Static" type="AnimatedSprite2D" parent="." unique_id=917393039]
+modulate = Color(1, 1, 1, 0.5137255)
+material = SubResource("ShaderMaterial_164u3")
+position = Vector2(640, 360)
+sprite_frames = SubResource("SpriteFrames_a1e7k")
+autoplay = "default"
+
+[node name="StaticLayer2" type="AnimatedSprite2D" parent="Static" unique_id=392824257]
+sprite_frames = SubResource("SpriteFrames_7sgu4")
+autoplay = "default"
+
+[node name="SettingsText" type="Label" parent="." unique_id=150164478]
+offset_left = 64.0
+offset_top = 64.0
+offset_right = 205.0
+offset_bottom = 97.0
+text = "KEY_SETTINGS"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="WindowText" type="Label" parent="." unique_id=1390724910]
+offset_left = 64.0
+offset_top = 192.0
+offset_right = 275.0
+offset_bottom = 241.0
+text = "KEY_WINDOWSET"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="SpriteSelectionText" type="Label" parent="." unique_id=1197047806]
+offset_left = 64.0
+offset_top = 448.0
+offset_right = 354.0
+offset_bottom = 497.0
+text = "KEY_SPRITE"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="OriginalSpritesText" type="Label" parent="." unique_id=40530854]
+offset_left = 128.0
+offset_top = 512.0
+offset_right = 339.0
+offset_bottom = 561.0
+text = "KEY_ORIG"
+label_settings = SubResource("LabelSettings_f1k54")
+
+[node name="RemasteredSpritesText" type="Label" parent="." unique_id=1154462026]
+offset_left = 128.0
+offset_top = 567.0
+offset_right = 392.0
+offset_bottom = 616.0
+text = "KEY_REMAST"
+label_settings = SubResource("LabelSettings_y4e5d")
+
+[node name="ComparisonText" type="Label" parent="." unique_id=402484928]
+offset_left = 128.0
+offset_top = 632.0
+offset_right = 304.0
+offset_bottom = 665.0
+text = "KEY_COMPARE"
+label_settings = SubResource("LabelSettings_lsq1j")
+
+[node name="FullscreenText" type="Label" parent="." unique_id=549169998]
+offset_left = 128.0
+offset_top = 272.0
+offset_right = 418.0
+offset_bottom = 321.0
+text = "KEY_FULLSC"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="WindowedText" type="Label" parent="." unique_id=1197327926]
+offset_left = 128.0
+offset_top = 320.0
+offset_right = 418.0
+offset_bottom = 369.0
+text = "KEY_WINDOW"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="HUDSettingsText" type="Label" parent="." unique_id=1747803718]
+offset_left = 448.0
+offset_top = 192.0
+offset_right = 765.0
+offset_bottom = 241.0
+text = "KEY_GAMESET"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="ChronometerText" type="Label" parent="." unique_id=1343542843]
+offset_left = 480.0
+offset_top = 272.0
+offset_right = 797.0
+offset_bottom = 321.0
+text = "KEY_CHRONO"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="PerspectiveText" type="Label" parent="." unique_id=18512366]
+offset_left = 480.0
+offset_top = 320.0
+offset_right = 797.0
+offset_bottom = 369.0
+text = "KEY_PERSPECTIVE"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="BorderlessText" type="Label" parent="." unique_id=195768050]
+offset_left = 128.0
+offset_top = 368.0
+offset_right = 418.0
+offset_bottom = 417.0
+text = "KEY_BORDER"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="UnlocksText" type="Label" parent="." unique_id=1098991105]
+offset_left = 776.0
+offset_top = 64.0
+offset_right = 1217.0
+offset_bottom = 113.0
+text = "KEY_UNLOCKS"
+label_settings = SubResource("LabelSettings_5aam8")
+horizontal_alignment = 2
+
+[node name="ExitText" type="Label" parent="." unique_id=1409372459]
+offset_left = 876.0
+offset_top = 616.0
+offset_right = 1217.0
+offset_bottom = 665.0
+text = "KEY_EXIT"
+label_settings = SubResource("LabelSettings_5aam8")
+horizontal_alignment = 2
+
+[node name="Fullscreen" type="Button" parent="." unique_id=1630821734]
+modulate = Color(1, 1, 1, 0)
+offset_left = 128.0
+offset_top = 272.0
+offset_right = 392.0
+offset_bottom = 312.0
+
+[node name="Windowed" type="Button" parent="." unique_id=2055609713]
+modulate = Color(1, 1, 1, 0)
+offset_left = 128.0
+offset_top = 320.0
+offset_right = 344.0
+offset_bottom = 360.0
+
+[node name="Borderless" type="Button" parent="." unique_id=1801556645]
+modulate = Color(1, 1, 1, 0)
+offset_left = 128.0
+offset_top = 368.0
+offset_right = 392.0
+offset_bottom = 408.0
+
+[node name="UnlocksEnter" type="Button" parent="." unique_id=1484413949]
+modulate = Color(1, 1, 1, 0)
+offset_left = 1032.0
+offset_top = 64.0
+offset_right = 1216.0
+offset_bottom = 112.0
+
+[node name="OriginalSprites" type="Button" parent="." unique_id=1326651305]
+modulate = Color(1, 1, 1, 0)
+offset_left = 128.0
+offset_top = 512.0
+offset_right = 344.0
+offset_bottom = 560.0
+
+[node name="RemasterSprites" type="Button" parent="." unique_id=882307979]
+modulate = Color(1, 1, 1, 0)
+offset_left = 128.0
+offset_top = 567.0
+offset_right = 392.0
+offset_bottom = 615.0
+
+[node name="Comparison" type="Button" parent="." unique_id=396976490]
+modulate = Color(1, 1, 1, 0)
+offset_left = 128.0
+offset_top = 632.0
+offset_right = 304.0
+offset_bottom = 664.0
+
+[node name="ExitToMenu" type="Button" parent="." unique_id=1589070996]
+modulate = Color(1, 1, 1, 0)
+offset_left = 1112.0
+offset_top = 613.0
+offset_right = 1216.0
+offset_bottom = 664.0
+
+[node name="ChronometerToggle" type="Button" parent="." unique_id=1630426025]
+modulate = Color(1, 1, 1, 0)
+offset_left = 480.0
+offset_top = 272.0
+offset_right = 768.0
+offset_bottom = 321.0
+
+[node name="PerspectiveToggle" type="Button" parent="." unique_id=1771288105]
+modulate = Color(1, 1, 1, 0)
+offset_left = 480.0
+offset_top = 321.0
+offset_right = 960.0
+offset_bottom = 368.0
+
+[node name="ArrowPOSITIONS" type="Label" parent="." unique_id=557730696]
+offset_left = -384.0
+offset_top = 200.0
+offset_right = -94.0
+offset_bottom = 249.0
+text = "Fullscreen
+48x 272y
+windowed
+48x 320y
+borderless
+48x 360y
+og sprites
+48x 512y
+rem sprites
+48x 568y
+quit
+1040x 613y
+enter hud
+448x 613y
+none
+48x -48y"
+label_settings = SubResource("LabelSettings_xdk28")
+
+[node name="Unlocks" type="Node2D" parent="." unique_id=936257133]
+visible = false
+modulate = Color(1, 1, 1, 0)
+
+[node name="ColorRect" type="ColorRect" parent="Unlocks" unique_id=988952208]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(1, 1, 1, 0)
+
+[node name="Background" type="Sprite2D" parent="Unlocks" unique_id=585999630]
+position = Vector2(640, 360)
+texture = ExtResource("24_f5jab")
+
+[node name="AySRy9m" type="Sprite2D" parent="Unlocks" unique_id=1874624605]
+visible = false
+position = Vector2(640, 359.99997)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("25_5aam8")
+
+[node name="FredPlushSection" type="Node2D" parent="Unlocks" unique_id=2088675243]
+
+[node name="ButtonL" type="Sprite2D" parent="Unlocks/FredPlushSection" unique_id=1321573554]
+position = Vector2(230.5, 166.5)
+texture = ExtResource("26_08885")
+
+[node name="ButtonM" type="Sprite2D" parent="Unlocks/FredPlushSection" unique_id=2096694937]
+position = Vector2(285.5, 166.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM2" type="Sprite2D" parent="Unlocks/FredPlushSection" unique_id=451764319]
+position = Vector2(382.5, 166.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM3" type="Sprite2D" parent="Unlocks/FredPlushSection" unique_id=932454723]
+position = Vector2(479.5, 166.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM4" type="Sprite2D" parent="Unlocks/FredPlushSection" unique_id=819504322]
+position = Vector2(576.5, 166.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM5" type="Sprite2D" parent="Unlocks/FredPlushSection" unique_id=532651196]
+position = Vector2(673.5, 166.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM6" type="Sprite2D" parent="Unlocks/FredPlushSection" unique_id=1769186386]
+position = Vector2(770.5, 166.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonR" type="Sprite2D" parent="Unlocks/FredPlushSection" unique_id=1559819012]
+position = Vector2(830, 166.5)
+scale = Vector2(1, 0.99999994)
+texture = ExtResource("28_pk14i")
+
+[node name="Freddyshop" type="Sprite2D" parent="Unlocks/FredPlushSection" unique_id=85428827]
+position = Vector2(299, 162)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("29_lsq1j")
+
+[node name="Description" type="Label" parent="Unlocks/FredPlushSection" unique_id=557411713]
+offset_left = 372.0
+offset_top = 132.0
+offset_right = 812.0
+offset_bottom = 192.0
+text = "Freddy Plushie
+Puts plush Freddy toy on your work desk."
+label_settings = SubResource("LabelSettings_1qqwx")
+vertical_alignment = 1
+
+[node name="BonPlushSection" type="Node2D" parent="Unlocks" unique_id=1319091647]
+
+[node name="ButtonL" type="Sprite2D" parent="Unlocks/BonPlushSection" unique_id=210781353]
+position = Vector2(230.5, 268.5)
+texture = ExtResource("26_08885")
+
+[node name="ButtonM" type="Sprite2D" parent="Unlocks/BonPlushSection" unique_id=251107950]
+position = Vector2(285.5, 268.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM2" type="Sprite2D" parent="Unlocks/BonPlushSection" unique_id=1758915984]
+position = Vector2(382.5, 268.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM3" type="Sprite2D" parent="Unlocks/BonPlushSection" unique_id=2133295384]
+position = Vector2(479.5, 268.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM4" type="Sprite2D" parent="Unlocks/BonPlushSection" unique_id=1664565921]
+position = Vector2(576.5, 268.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM5" type="Sprite2D" parent="Unlocks/BonPlushSection" unique_id=1452087698]
+position = Vector2(673.5, 268.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM6" type="Sprite2D" parent="Unlocks/BonPlushSection" unique_id=1968254052]
+position = Vector2(770.5, 268.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonR" type="Sprite2D" parent="Unlocks/BonPlushSection" unique_id=840162120]
+position = Vector2(830, 268.5)
+scale = Vector2(1, 0.99999994)
+texture = ExtResource("28_pk14i")
+
+[node name="Bonnieshop" type="Sprite2D" parent="Unlocks/BonPlushSection" unique_id=1048103607]
+position = Vector2(300, 264)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("30_f1k54")
+
+[node name="Description" type="Label" parent="Unlocks/BonPlushSection" unique_id=1301256417]
+offset_left = 372.0
+offset_top = 234.0
+offset_right = 812.0
+offset_bottom = 294.0
+text = "Bonnie Plushie
+Puts plush Bonnie toy on your work desk."
+label_settings = SubResource("LabelSettings_1qqwx")
+vertical_alignment = 1
+
+[node name="ChicaPlushSection" type="Node2D" parent="Unlocks" unique_id=505120038]
+
+[node name="ButtonL" type="Sprite2D" parent="Unlocks/ChicaPlushSection" unique_id=1434823058]
+position = Vector2(230.5, 368.5)
+texture = ExtResource("26_08885")
+
+[node name="ButtonM" type="Sprite2D" parent="Unlocks/ChicaPlushSection" unique_id=183004108]
+position = Vector2(285.5, 368.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM2" type="Sprite2D" parent="Unlocks/ChicaPlushSection" unique_id=2139066638]
+position = Vector2(382.5, 368.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM3" type="Sprite2D" parent="Unlocks/ChicaPlushSection" unique_id=2120566655]
+position = Vector2(479.5, 368.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM4" type="Sprite2D" parent="Unlocks/ChicaPlushSection" unique_id=658340573]
+position = Vector2(576.5, 368.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM5" type="Sprite2D" parent="Unlocks/ChicaPlushSection" unique_id=1967269117]
+position = Vector2(673.5, 368.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM6" type="Sprite2D" parent="Unlocks/ChicaPlushSection" unique_id=1464175992]
+position = Vector2(770.5, 368.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonR" type="Sprite2D" parent="Unlocks/ChicaPlushSection" unique_id=685233937]
+position = Vector2(830, 368.5)
+scale = Vector2(1, 0.99999994)
+texture = ExtResource("28_pk14i")
+
+[node name="Chicashop" type="Sprite2D" parent="Unlocks/ChicaPlushSection" unique_id=1646224912]
+position = Vector2(299, 364)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("31_y4e5d")
+
+[node name="Description" type="Label" parent="Unlocks/ChicaPlushSection" unique_id=2073178733]
+offset_left = 372.0
+offset_top = 334.0
+offset_right = 812.0
+offset_bottom = 394.0
+text = "Chica Plushie
+Puts plush Chica toy on your work desk."
+label_settings = SubResource("LabelSettings_1qqwx")
+vertical_alignment = 1
+
+[node name="FoxyPlushSection" type="Node2D" parent="Unlocks" unique_id=1558416781]
+
+[node name="ButtonL" type="Sprite2D" parent="Unlocks/FoxyPlushSection" unique_id=1700749699]
+position = Vector2(230.5, 469.5)
+texture = ExtResource("26_08885")
+
+[node name="ButtonM" type="Sprite2D" parent="Unlocks/FoxyPlushSection" unique_id=1220567630]
+position = Vector2(285.5, 469.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM2" type="Sprite2D" parent="Unlocks/FoxyPlushSection" unique_id=1227188883]
+position = Vector2(382.5, 469.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM3" type="Sprite2D" parent="Unlocks/FoxyPlushSection" unique_id=1469772585]
+position = Vector2(479.5, 469.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM4" type="Sprite2D" parent="Unlocks/FoxyPlushSection" unique_id=1152882534]
+position = Vector2(576.5, 469.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM5" type="Sprite2D" parent="Unlocks/FoxyPlushSection" unique_id=1956465128]
+position = Vector2(673.5, 469.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM6" type="Sprite2D" parent="Unlocks/FoxyPlushSection" unique_id=2075704253]
+position = Vector2(770.5, 469.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonR" type="Sprite2D" parent="Unlocks/FoxyPlushSection" unique_id=506671171]
+position = Vector2(830, 469.5)
+scale = Vector2(1, 0.99999994)
+texture = ExtResource("28_pk14i")
+
+[node name="Foxyshop" type="Sprite2D" parent="Unlocks/FoxyPlushSection" unique_id=480308245]
+position = Vector2(300, 464.00003)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("32_udfly")
+
+[node name="Description" type="Label" parent="Unlocks/FoxyPlushSection" unique_id=1846146483]
+offset_left = 372.0
+offset_top = 434.0
+offset_right = 812.0
+offset_bottom = 494.0
+text = "Foxy Plushie
+Puts plush Foxy toy on your work desk."
+label_settings = SubResource("LabelSettings_1qqwx")
+vertical_alignment = 1
+
+[node name="CheatsSection" type="Node2D" parent="Unlocks" unique_id=29041824]
+
+[node name="ButtonL" type="Sprite2D" parent="Unlocks/CheatsSection" unique_id=1830796005]
+position = Vector2(230.5, 568.5)
+texture = ExtResource("26_08885")
+
+[node name="ButtonM" type="Sprite2D" parent="Unlocks/CheatsSection" unique_id=1613115320]
+position = Vector2(285.5, 568.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM2" type="Sprite2D" parent="Unlocks/CheatsSection" unique_id=610203595]
+position = Vector2(382.5, 568.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM3" type="Sprite2D" parent="Unlocks/CheatsSection" unique_id=703197766]
+position = Vector2(479.5, 568.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM4" type="Sprite2D" parent="Unlocks/CheatsSection" unique_id=3473304]
+position = Vector2(576.5, 568.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM5" type="Sprite2D" parent="Unlocks/CheatsSection" unique_id=2025692653]
+position = Vector2(673.5, 568.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonM6" type="Sprite2D" parent="Unlocks/CheatsSection" unique_id=406063726]
+position = Vector2(770.5, 568.5)
+texture = ExtResource("27_7shpc")
+
+[node name="ButtonR" type="Sprite2D" parent="Unlocks/CheatsSection" unique_id=1589065847]
+position = Vector2(830, 568.5)
+scale = Vector2(1, 0.99999994)
+texture = ExtResource("28_pk14i")
+
+[node name="Cheatsshop" type="Sprite2D" parent="Unlocks/CheatsSection" unique_id=26739394]
+position = Vector2(300, 563)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("33_yqpv3")
+
+[node name="Description" type="Label" parent="Unlocks/CheatsSection" unique_id=439516344]
+offset_left = 372.0
+offset_top = 533.0
+offset_right = 812.0
+offset_bottom = 593.0
+text = "Cheats
+Unlimited power and faster nights."
+label_settings = SubResource("LabelSettings_1qqwx")
+vertical_alignment = 1
+
+[node name="UnlocksExitText" type="Label" parent="Unlocks" unique_id=2139724402]
+offset_left = 1032.0
+offset_top = 616.0
+offset_right = 1217.0
+offset_bottom = 665.0
+text = "Back"
+label_settings = SubResource("LabelSettings_5aam8")
+horizontal_alignment = 2
+
+[node name="UnlocksExit" type="Button" parent="Unlocks" unique_id=1204801315]
+modulate = Color(1, 1, 1, 0)
+offset_left = 1104.0
+offset_top = 616.0
+offset_right = 1224.0
+offset_bottom = 656.0
+
+[node name="Button1Sprite" type="AnimatedSprite2D" parent="Unlocks" unique_id=1296403686]
+position = Vector2(900, 166.5)
+scale = Vector2(1, 1.4272726)
+sprite_frames = SubResource("SpriteFrames_10s6t")
+animation = &"Off"
+
+[node name="Button2Sprite" type="AnimatedSprite2D" parent="Unlocks" unique_id=1960560470]
+position = Vector2(900, 268.5)
+scale = Vector2(1, 1.4272726)
+sprite_frames = SubResource("SpriteFrames_10s6t")
+animation = &"Off"
+
+[node name="Button3Sprite" type="AnimatedSprite2D" parent="Unlocks" unique_id=1720994732]
+position = Vector2(900, 368.5)
+scale = Vector2(1, 1.4272726)
+sprite_frames = SubResource("SpriteFrames_10s6t")
+animation = &"Off"
+
+[node name="Button4Sprite" type="AnimatedSprite2D" parent="Unlocks" unique_id=709002166]
+position = Vector2(900, 469.5)
+scale = Vector2(1, 1.4272726)
+sprite_frames = SubResource("SpriteFrames_10s6t")
+animation = &"Off"
+
+[node name="Button5Sprite" type="AnimatedSprite2D" parent="Unlocks" unique_id=1602695526]
+position = Vector2(900, 568.5)
+scale = Vector2(1, 1.4272726)
+sprite_frames = SubResource("SpriteFrames_10s6t")
+animation = &"Off"
+
+[node name="ToggleFreddy" type="Button" parent="Unlocks" unique_id=1898426682]
+modulate = Color(1, 1, 1, 0)
+offset_left = 835.0
+offset_top = 127.0
+offset_right = 957.0
+offset_bottom = 196.0
+
+[node name="ToggleBonnie" type="Button" parent="Unlocks" unique_id=871397590]
+modulate = Color(1, 1, 1, 0)
+offset_left = 835.0
+offset_top = 229.0
+offset_right = 957.0
+offset_bottom = 298.0
+
+[node name="ToggleChica" type="Button" parent="Unlocks" unique_id=1253390157]
+modulate = Color(1, 1, 1, 0)
+offset_left = 835.0
+offset_top = 330.0
+offset_right = 957.0
+offset_bottom = 399.0
+
+[node name="ToggleFoxy" type="Button" parent="Unlocks" unique_id=1004545723]
+modulate = Color(1, 1, 1, 0)
+offset_left = 835.0
+offset_top = 430.0
+offset_right = 957.0
+offset_bottom = 499.0
+
+[node name="ToggleCheats" type="Button" parent="Unlocks" unique_id=2016507090]
+modulate = Color(1, 1, 1, 0)
+offset_left = 835.0
+offset_top = 529.0
+offset_right = 957.0
+offset_bottom = 598.0
+
+[node name="Arrow" type="Label" parent="." unique_id=1885022745]
+offset_left = -48.0
+offset_top = -48.0
+offset_right = 5.0
+offset_bottom = 1.0
+text = ">>"
+label_settings = SubResource("LabelSettings_xdk28")
+
+[node name="Fades" type="AnimationPlayer" parent="." unique_id=1474744055]
+libraries/ = SubResource("AnimationLibrary_08885")
+
+[node name="BG" type="AudioStreamPlayer" parent="." unique_id=24779990]
+stream = ExtResource("29_5aam8")
+autoplay = true
+
+[node name="Bleep" type="AudioStreamPlayer" parent="." unique_id=30830123]
+stream = ExtResource("30_08885")
+volume_db = 8.0
+autoplay = true
+
+[node name="SetOption" type="AudioStreamPlayer" parent="." unique_id=1895540022]
+stream = ExtResource("36_f1k54")
+
+[node name="StaticTransition" type="AnimatedSprite2D" parent="." unique_id=1886709115]
+visible = false
+sprite_frames = SubResource("SpriteFrames_gg62q")
+autoplay = "default"
+centered = false
+
+[connection signal="timeout" from="FreddyMenu/TwitchRest" to="FreddyMenu" method="_on_twitch_rest_timeout"]
+[connection signal="timeout" from="FreddyMenu/TwitchTime" to="FreddyMenu" method="_on_twitch_time_timeout"]
+[connection signal="timeout" from="FreddyMenu/Fade" to="FreddyMenu" method="_on_fade_timeout"]
+[connection signal="mouse_entered" from="Fullscreen" to="." method="_on_fullscreen_mouse_entered"]
+[connection signal="mouse_exited" from="Fullscreen" to="." method="_on_fullscreen_mouse_exited"]
+[connection signal="pressed" from="Fullscreen" to="." method="_on_fullscreen_pressed"]
+[connection signal="mouse_entered" from="Windowed" to="." method="_on_windowed_mouse_entered"]
+[connection signal="mouse_exited" from="Windowed" to="." method="_on_windowed_mouse_exited"]
+[connection signal="pressed" from="Windowed" to="." method="_on_windowed_pressed"]
+[connection signal="mouse_entered" from="Borderless" to="." method="_on_borderless_mouse_entered"]
+[connection signal="mouse_exited" from="Borderless" to="." method="_on_borderless_mouse_exited"]
+[connection signal="pressed" from="Borderless" to="." method="_on_borderless_pressed"]
+[connection signal="mouse_entered" from="UnlocksEnter" to="." method="_on_unlocks_enter_mouse_entered"]
+[connection signal="mouse_exited" from="UnlocksEnter" to="." method="_on_unlocks_enter_mouse_exited"]
+[connection signal="pressed" from="UnlocksEnter" to="." method="_on_unlocks_enter_pressed"]
+[connection signal="mouse_entered" from="OriginalSprites" to="." method="_on_original_sprites_mouse_entered"]
+[connection signal="mouse_exited" from="OriginalSprites" to="." method="_on_original_sprites_mouse_exited"]
+[connection signal="pressed" from="OriginalSprites" to="." method="_on_original_sprites_pressed"]
+[connection signal="mouse_entered" from="RemasterSprites" to="." method="_on_remaster_sprites_mouse_entered"]
+[connection signal="mouse_exited" from="RemasterSprites" to="." method="_on_remaster_sprites_mouse_exited"]
+[connection signal="pressed" from="RemasterSprites" to="." method="_on_remaster_sprites_pressed"]
+[connection signal="pressed" from="Comparison" to="." method="_on_comparison_pressed"]
+[connection signal="mouse_entered" from="ExitToMenu" to="." method="_on_exit_to_menu_mouse_entered"]
+[connection signal="mouse_exited" from="ExitToMenu" to="." method="_on_exit_to_menu_mouse_exited"]
+[connection signal="pressed" from="ExitToMenu" to="." method="_on_exit_to_menu_pressed"]
+[connection signal="mouse_entered" from="ChronometerToggle" to="." method="_on_chronometer_toggle_mouse_entered"]
+[connection signal="mouse_exited" from="ChronometerToggle" to="." method="_on_chronometer_toggle_mouse_exited"]
+[connection signal="pressed" from="ChronometerToggle" to="." method="_on_chronometer_toggle_pressed"]
+[connection signal="mouse_entered" from="PerspectiveToggle" to="." method="_on_perspective_toggle_mouse_entered"]
+[connection signal="mouse_exited" from="PerspectiveToggle" to="." method="_on_perspective_toggle_mouse_exited"]
+[connection signal="pressed" from="PerspectiveToggle" to="." method="_on_perspective_toggle_pressed"]
+[connection signal="mouse_entered" from="Unlocks/UnlocksExit" to="." method="_on_unlocks_exit_mouse_entered"]
+[connection signal="mouse_exited" from="Unlocks/UnlocksExit" to="." method="_on_unlocks_exit_mouse_exited"]
+[connection signal="pressed" from="Unlocks/UnlocksExit" to="." method="_on_unlocks_exit_pressed"]
+[connection signal="pressed" from="Unlocks/ToggleFreddy" to="." method="_on_toggle_freddy_pressed"]
+[connection signal="pressed" from="Unlocks/ToggleBonnie" to="." method="_on_toggle_bonnie_pressed"]
+[connection signal="pressed" from="Unlocks/ToggleChica" to="." method="_on_toggle_chica_pressed"]
+[connection signal="pressed" from="Unlocks/ToggleFoxy" to="." method="_on_toggle_foxy_pressed"]
+[connection signal="pressed" from="Unlocks/ToggleCheats" to="." method="_on_toggle_cheats_pressed"]

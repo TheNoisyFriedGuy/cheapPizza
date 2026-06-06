@@ -1,0 +1,22 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://xt4gbypu0nbg"]
+
+[ext_resource type="Texture2D" uid="uid://dhhb1cx1oinu4" path="res://sprites/remasterSprites/fanremaster/294.png" id="1_gpnn5"]
+[ext_resource type="Texture2D" uid="uid://cbm3uvn7b6ao" path="res://sprites/remasterSprites/fanremaster/357.png" id="2_u88ci"]
+[ext_resource type="Texture2D" uid="uid://cgt5b7jpw5dmi" path="res://sprites/remasterSprites/fanremaster/386.png" id="3_6fqeq"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_gpnn5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_u88ci")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6fqeq")
+}],
+"loop": true,
+"name": &"default",
+"speed": 30.0
+}]

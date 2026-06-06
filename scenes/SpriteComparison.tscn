@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://dca6qenajuxe2"]
+
+[ext_resource type="Script" uid="uid://dwqyh4xrcbxb0" path="res://source/SpriteComparison.gd" id="1_4ufei"]
+[ext_resource type="Texture2D" uid="uid://chchhxbemrjxa" path="res://sprites/39.png" id="2_epvub"]
+[ext_resource type="Texture2D" uid="uid://2f08trmhkc3t" path="res://sprites/ScrollLimit.png" id="2_vfkne"]
+[ext_resource type="Texture2D" uid="uid://dm6653b3ltyb8" path="res://sprites/remasterSprites/591.png" id="3_7eibr"]
+[ext_resource type="Shader" uid="uid://ccmcilmybdn55" path="res://shaders/Perspective.gdshader" id="4_7eibr"]
+[ext_resource type="Script" uid="uid://dtqwiojcwydvc" path="res://source/CameraScroller.gd" id="4_uv7gv"]
+[ext_resource type="FontFile" uid="uid://dhyvumrn43gub" path="res://Consolas.ttf" id="5_4ufei"]
+[ext_resource type="Texture2D" uid="uid://b011ruiy3sqya" path="res://sprites/17.png" id="5_uv7gv"]
+[ext_resource type="AudioStream" uid="uid://vl0a2hedl6v5" path="res://sounds/darkness music.wav" id="8_uv7gv"]
+[ext_resource type="Texture2D" uid="uid://dtry4xt5he2gq" path="res://sprites/4.png" id="9_vfkne"]
+[ext_resource type="Texture2D" uid="uid://c0873014sc1uv" path="res://sprites/6.png" id="10_uh4j2"]
+[ext_resource type="Texture2D" uid="uid://3klb8ub3n2jb" path="res://sprites/8.png" id="11_lydhq"]
+[ext_resource type="Texture2D" uid="uid://dbsl2rm8qj1dj" path="res://sprites/9.png" id="12_j1y53"]
+[ext_resource type="Texture2D" uid="uid://c0uwt50nkemcg" path="res://sprites/10.png" id="13_2mg7d"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_flruj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_epvub")
+}],
+"loop": true,
+"name": &"Original",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_7eibr")
+}],
+"loop": true,
+"name": &"Remaster",
+"speed": 5.0
+}]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xbw1n"]
+shader = ExtResource("4_7eibr")
+shader_parameter/zoom = 0.2
+shader_parameter/sharpness = 2.0
+shader_parameter/direction = Vector2(0, 1)
+shader_parameter/wrapping_mode = 0
+
+[sub_resource type="LabelSettings" id="LabelSettings_y0iu7"]
+font = ExtResource("5_4ufei")
+font_size = 32
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7bwtl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_vfkne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_uh4j2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_lydhq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_j1y53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_2mg7d")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"default",
+"speed": 30.0
+}]
+
+[node name="SpriteComparison" type="Node2D" unique_id=49390183]
+script = ExtResource("1_4ufei")
+
+[node name="OfficeLimit" type="Sprite2D" parent="." unique_id=507469260]
+texture = ExtResource("2_vfkne")
+centered = false
+
+[node name="Background" type="AnimatedSprite2D" parent="." unique_id=2123298935]
+sprite_frames = SubResource("SpriteFrames_flruj")
+animation = &"Original"
+autoplay = "Original"
+centered = false
+
+[node name="Perspective" type="Sprite2D" parent="." unique_id=1418826119]
+material = SubResource("ShaderMaterial_xbw1n")
+position = Vector2(800, 360)
+scale = Vector2(1.2500001, 1)
+texture = ExtResource("5_uv7gv")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=822680946 node_paths=PackedStringArray("officeSprite")]
+anchor_mode = 0
+script = ExtResource("4_uv7gv")
+scrollArea = 300
+scrollSpeed = 600.0
+scrollDivisions = 3
+officeSprite = NodePath("../OfficeLimit")
+
+[node name="Label" type="Label" parent="Camera2D" unique_id=871494484]
+offset_left = 64.0
+offset_top = 64.0
+offset_right = 364.0
+offset_bottom = 97.0
+text = "Sprites: Original"
+label_settings = SubResource("LabelSettings_y0iu7")
+
+[node name="Label2" type="Label" parent="Camera2D" unique_id=1700937267]
+offset_left = 64.0
+offset_top = 552.0
+offset_right = 838.0
+offset_bottom = 657.0
+text = "Use your mouse or WASD to move.
+Click \"Switch\" or press E to change sprites.
+Click Exit to, well, exit, or ESC"
+label_settings = SubResource("LabelSettings_y0iu7")
+
+[node name="Label3" type="Label" parent="Camera2D" unique_id=1701345022]
+offset_left = 1112.0
+offset_top = 624.0
+offset_right = 1218.0
+offset_bottom = 657.0
+text = "Switch"
+label_settings = SubResource("LabelSettings_y0iu7")
+
+[node name="Label4" type="Label" parent="Camera2D" unique_id=792680443]
+offset_left = 1148.0
+offset_top = 64.0
+offset_right = 1218.0
+offset_bottom = 97.0
+text = "Exit"
+label_settings = SubResource("LabelSettings_y0iu7")
+horizontal_alignment = 2
+
+[node name="Button" type="Button" parent="Camera2D" unique_id=1186598684]
+modulate = Color(1, 1, 1, 0)
+offset_left = 1112.0
+offset_top = 616.0
+offset_right = 1216.0
+offset_bottom = 657.0
+
+[node name="Button2" type="Button" parent="Camera2D" unique_id=367496638]
+modulate = Color(1, 1, 1, 0)
+offset_left = 1148.0
+offset_top = 64.0
+offset_right = 1224.0
+offset_bottom = 97.0
+
+[node name="StaticTransition" type="AnimatedSprite2D" parent="Camera2D" unique_id=1704949938]
+sprite_frames = SubResource("SpriteFrames_7bwtl")
+autoplay = "default"
+centered = false
+
+[node name="Sound" type="AudioStreamPlayer" parent="." unique_id=257300627]
+stream = ExtResource("8_uv7gv")
+autoplay = true
+
+[connection signal="pressed" from="Camera2D/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Camera2D/Button2" to="." method="_on_button_2_pressed"]

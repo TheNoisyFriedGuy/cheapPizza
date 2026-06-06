@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bcbpcyvooowrv"]
+
+[ext_resource type="Script" uid="uid://dawt7typmgm2m" path="res://source/GoldenFreddyJumpscare.gd" id="1_mkoxr"]
+[ext_resource type="Texture2D" uid="uid://dtujnv0t7428h" path="res://sprites/548.png" id="1_qupcx"]
+[ext_resource type="AudioStream" uid="uid://c5b21bh360ioy" path="res://sounds/XSCREAM2.wav" id="3_ljlrw"]
+
+[node name="GoldenFreddy" type="Node2D" unique_id=14604989]
+script = ExtResource("1_mkoxr")
+
+[node name="BG" type="Sprite2D" parent="." unique_id=1078751655]
+position = Vector2(640, 360)
+texture = ExtResource("1_qupcx")
+
+[node name="Jumpscare" type="AudioStreamPlayer" parent="." unique_id=816542763]
+stream = ExtResource("3_ljlrw")
+autoplay = true
+
+[node name="Timer" type="Timer" parent="." unique_id=729200432]
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

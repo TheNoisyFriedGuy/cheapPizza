@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://dlsql2v4fglu1"]
+
+[ext_resource type="Texture2D" uid="uid://ckg24s3bo6klt" path="res://sprites/12.png" id="1_1qhdo"]
+[ext_resource type="Script" uid="uid://o7xpd0f1i673" path="res://source/DeadStatic.gd" id="1_cqfrb"]
+[ext_resource type="Texture2D" uid="uid://c2wmcsttuwdh0" path="res://sprites/13.png" id="2_lsi8g"]
+[ext_resource type="Texture2D" uid="uid://64grk88dgtuu" path="res://sprites/14.png" id="3_cqfrb"]
+[ext_resource type="Texture2D" uid="uid://kwrbyrff2rk8" path="res://sprites/15.png" id="4_xvi8f"]
+[ext_resource type="Texture2D" uid="uid://bflx3f88phjd7" path="res://sprites/16.png" id="5_cu4mu"]
+[ext_resource type="Texture2D" uid="uid://b011ruiy3sqya" path="res://sprites/17.png" id="6_jf0x8"]
+[ext_resource type="Texture2D" uid="uid://b38iu2d1d51i6" path="res://sprites/18.png" id="7_a11pn"]
+[ext_resource type="Texture2D" uid="uid://dmiivlhobd8yu" path="res://sprites/20.png" id="8_fwidx"]
+[ext_resource type="Texture2D" uid="uid://dtry4xt5he2gq" path="res://sprites/4.png" id="9_qoaau"]
+[ext_resource type="Texture2D" uid="uid://c0873014sc1uv" path="res://sprites/6.png" id="10_0axgm"]
+[ext_resource type="Texture2D" uid="uid://3klb8ub3n2jb" path="res://sprites/8.png" id="11_nmver"]
+[ext_resource type="Texture2D" uid="uid://dbsl2rm8qj1dj" path="res://sprites/9.png" id="12_oxvsp"]
+[ext_resource type="Texture2D" uid="uid://c0uwt50nkemcg" path="res://sprites/10.png" id="13_ypmlt"]
+[ext_resource type="AudioStream" uid="uid://dkm81st4raeew" path="res://sounds/static.wav" id="15_xvi8f"]
+[ext_resource type="PackedScene" uid="uid://liesfreuusc8" path="res://debug/DebugInfo.tscn" id="16_xvi8f"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lqxea"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1qhdo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_lsi8g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_cqfrb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xvi8f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_cu4mu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_jf0x8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_a11pn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_fwidx")
+}],
+"loop": true,
+"name": &"default",
+"speed": 60.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gnmjs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_qoaau")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_0axgm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_nmver")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_oxvsp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ypmlt")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"default",
+"speed": 30.0
+}]
+
+[sub_resource type="Animation" id="Animation_cu4mu"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Static:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_jf0x8"]
+resource_name = "new_animation"
+length = 11.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Static:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 10.000001, 11),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_a11pn"]
+_data = {
+&"RESET": SubResource("Animation_cu4mu"),
+&"new_animation": SubResource("Animation_jf0x8")
+}
+
+[node name="DeadStatic" type="Node2D" unique_id=1953324802]
+script = ExtResource("1_cqfrb")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1975238735]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
+[node name="Static" type="AnimatedSprite2D" parent="." unique_id=149389367]
+position = Vector2(640, 360)
+sprite_frames = SubResource("SpriteFrames_lqxea")
+autoplay = "default"
+frame_progress = 0.534845
+
+[node name="Flash" type="AnimatedSprite2D" parent="." unique_id=143907792]
+position = Vector2(640, 360)
+sprite_frames = SubResource("SpriteFrames_gnmjs")
+autoplay = "default"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=760784379]
+stream = ExtResource("15_xvi8f")
+autoplay = true
+
+[node name="Timer" type="Timer" parent="." unique_id=1075062309]
+wait_time = 11.0
+one_shot = true
+autostart = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=305395867]
+libraries/ = SubResource("AnimationLibrary_a11pn")
+autoplay = &"new_animation"
+
+[node name="DebugInfo" parent="." unique_id=593793230 instance=ExtResource("16_xvi8f")]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://cjd1gacptjc1f"]
+
+[ext_resource type="Script" uid="uid://05xb2hn5ko0o" path="res://source/FreddyPowerOutJumpscare.gd" id="1_xoowp"]
+[ext_resource type="Texture2D" uid="uid://ba1supua73fb2" path="res://sprites/326.png" id="2_dtyqd"]
+[ext_resource type="Texture2D" uid="uid://h2sowypad82y" path="res://sprites/307.png" id="3_q8f8n"]
+[ext_resource type="Texture2D" uid="uid://dgv7srgn47rwf" path="res://sprites/348.png" id="4_vf8r3"]
+[ext_resource type="Texture2D" uid="uid://bd32f661o4is3" path="res://sprites/309.png" id="5_jurts"]
+[ext_resource type="Texture2D" uid="uid://bnwasiw2x3d6x" path="res://sprites/310.png" id="6_nfa08"]
+[ext_resource type="Texture2D" uid="uid://covphl0g34qsy" path="res://sprites/311.png" id="7_1rxhn"]
+[ext_resource type="Texture2D" uid="uid://dylhdd7v5kn2x" path="res://sprites/312.png" id="8_k1x2g"]
+[ext_resource type="Texture2D" uid="uid://buuui8lqhnuh2" path="res://sprites/313.png" id="9_7cwxr"]
+[ext_resource type="Texture2D" uid="uid://b484jqc8dx3gt" path="res://sprites/314.png" id="10_j2vwp"]
+[ext_resource type="Texture2D" uid="uid://cd2pjstauarbd" path="res://sprites/315.png" id="11_ihxg0"]
+[ext_resource type="Texture2D" uid="uid://cq75mvgo5ar3m" path="res://sprites/316.png" id="12_oqse2"]
+[ext_resource type="Texture2D" uid="uid://ddf14u3utqfdy" path="res://sprites/317.png" id="13_gvy8y"]
+[ext_resource type="Texture2D" uid="uid://coqxt400dyt71" path="res://sprites/318.png" id="14_b1w3k"]
+[ext_resource type="Texture2D" uid="uid://whm5h7neu2s5" path="res://sprites/319.png" id="15_jh6oa"]
+[ext_resource type="Texture2D" uid="uid://q2sjex77d1in" path="res://sprites/320.png" id="16_mqesn"]
+[ext_resource type="Texture2D" uid="uid://chmna0mdo3682" path="res://sprites/321.png" id="17_kogs6"]
+[ext_resource type="Texture2D" uid="uid://olth6x4q8bi2" path="res://sprites/322.png" id="18_mniof"]
+[ext_resource type="Texture2D" uid="uid://cn3lorqub8o4d" path="res://sprites/323.png" id="19_u8xj6"]
+[ext_resource type="Texture2D" uid="uid://bfhxhtupn4i52" path="res://sprites/324.png" id="20_a7wqq"]
+[ext_resource type="Texture2D" uid="uid://cstvkb6nm8su5" path="res://sprites/325.png" id="21_tcshv"]
+[ext_resource type="AudioStream" uid="uid://caau8ldw3ncf7" path="res://sounds/XSCREAM.wav" id="22_5lcxq"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_43aqn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dtyqd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_q8f8n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_vf8r3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_jurts")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_nfa08")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1rxhn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_k1x2g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_7cwxr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_j2vwp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ihxg0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_oqse2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_gvy8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_b1w3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_jh6oa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_mqesn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_kogs6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_mniof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_u8xj6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_a7wqq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_tcshv")
+}],
+"loop": false,
+"name": &"default",
+"speed": 30.0
+}]
+
+[node name="FreddyPowerOutJumpscare" type="Node2D" unique_id=2096223799]
+script = ExtResource("1_xoowp")
+
+[node name="Freddy" type="AnimatedSprite2D" parent="." unique_id=369377466]
+position = Vector2(640, 360)
+sprite_frames = SubResource("SpriteFrames_43aqn")
+autoplay = "default"
+
+[node name="Jumpscare" type="AudioStreamPlayer" parent="." unique_id=527779205]
+stream = ExtResource("22_5lcxq")
+autoplay = true
+
+[node name="JumpscareTimer" type="Timer" parent="." unique_id=2024541830]
+wait_time = 0.65
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="JumpscareTimer" to="." method="_on_jumpscare_timer_timeout"]

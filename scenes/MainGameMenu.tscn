@@ -1,0 +1,851 @@
+[gd_scene format=3 uid="uid://cpjlnb6lxjrsc"]
+
+[ext_resource type="Script" uid="uid://dbacyb85dr1tk" path="res://source/Menu.gd" id="1_dktgi"]
+[ext_resource type="Texture2D" uid="uid://d2qmjobiunou4" path="res://sprites/431.png" id="1_fejoa"]
+[ext_resource type="Shader" uid="uid://bwrg15sgvbea3" path="res://shaders/Add.gdshader" id="2_vnyow"]
+[ext_resource type="Texture2D" uid="uid://ckg24s3bo6klt" path="res://sprites/12.png" id="3_dktgi"]
+[ext_resource type="Texture2D" uid="uid://dke1q23ksjto3" path="res://sprites/440.png" id="3_ihsiw"]
+[ext_resource type="Script" uid="uid://c16hd5f3x5bhm" path="res://source/FreddyMenuAnimation.gd" id="3_xrm6n"]
+[ext_resource type="Texture2D" uid="uid://c2wmcsttuwdh0" path="res://sprites/13.png" id="4_6kauu"]
+[ext_resource type="Texture2D" uid="uid://wkjckta74sy" path="res://sprites/441.png" id="4_kjht6"]
+[ext_resource type="Texture2D" uid="uid://blqrspadyg8wg" path="res://sprites/442.png" id="5_jr06i"]
+[ext_resource type="Texture2D" uid="uid://64grk88dgtuu" path="res://sprites/14.png" id="5_k2ylk"]
+[ext_resource type="Texture2D" uid="uid://kwrbyrff2rk8" path="res://sprites/15.png" id="6_j8kuo"]
+[ext_resource type="Texture2D" uid="uid://bflx3f88phjd7" path="res://sprites/16.png" id="7_6xi7r"]
+[ext_resource type="Texture2D" uid="uid://b011ruiy3sqya" path="res://sprites/17.png" id="8_810t4"]
+[ext_resource type="Texture2D" uid="uid://b38iu2d1d51i6" path="res://sprites/18.png" id="9_pkbjc"]
+[ext_resource type="Texture2D" uid="uid://dmiivlhobd8yu" path="res://sprites/20.png" id="10_g70sg"]
+[ext_resource type="Texture2D" uid="uid://c2onr45akansm" path="res://sprites/430.png" id="12_8iem5"]
+[ext_resource type="Texture2D" uid="uid://clfwxnquijcc8" path="res://sprites/444.png" id="12_oidps"]
+[ext_resource type="FontFile" uid="uid://dhyvumrn43gub" path="res://Consolas.ttf" id="13_pkksy"]
+[ext_resource type="Texture2D" uid="uid://dgqly11pfsdf1" path="res://sprites/434.png" id="13_r5bdq"]
+[ext_resource type="Texture2D" uid="uid://d2ds5wi4rcjlj" path="res://sprites/435.png" id="14_xrm6n"]
+[ext_resource type="AudioStream" uid="uid://vl0a2hedl6v5" path="res://sounds/darkness music.wav" id="15_6kauu"]
+[ext_resource type="Texture2D" uid="uid://bpqkialmvexyx" path="res://sprites/436.png" id="15_yti7a"]
+[ext_resource type="Texture2D" uid="uid://jxp87ba2ytwj" path="res://sprites/437.png" id="16_8bp78"]
+[ext_resource type="AudioStream" uid="uid://20hb7yolsihr" path="res://sounds/blip3.wav" id="16_k2ylk"]
+[ext_resource type="Texture2D" uid="uid://csvwv7a1mwh6v" path="res://sprites/438.png" id="17_ihsiw"]
+[ext_resource type="Texture2D" uid="uid://dsjomayovbc1r" path="res://sprites/574.png" id="17_j8kuo"]
+[ext_resource type="Texture2D" uid="uid://djci1viwfnbdy" path="res://sprites/439.png" id="18_kjht6"]
+[ext_resource type="Texture2D" uid="uid://b2jadjkr6hkfp" path="res://sprites/452.png" id="19_jr06i"]
+[ext_resource type="Texture2D" uid="uid://i038fxtbdjmm" path="res://references/Captura de pantalla 2026-05-31 231403.png" id="24_jr06i"]
+[ext_resource type="AudioStream" uid="uid://dmoimxd4gciuj" path="res://sounds/static2.wav" id="25_r5bdq"]
+[ext_resource type="Texture2D" uid="uid://cm0ydlt3t71by" path="res://sprites/432.png" id="27_e6t28"]
+[ext_resource type="FontFile" uid="uid://doyq0e77resli" path="res://LCDSolid.ttf" id="28_caad6"]
+[ext_resource type="Texture2D" uid="uid://dami4aqdc2lxk" path="res://references/Captura de pantalla 2026-05-31 233338.png" id="33_0yttc"]
+[ext_resource type="Script" uid="uid://cg8qi5b1rfgqu" path="res://source/CustomNight.gd" id="33_v7l4u"]
+[ext_resource type="Texture2D" uid="uid://dv4bkcw3c3xyc" path="res://sprites/527.png" id="34_fvpqw"]
+[ext_resource type="Texture2D" uid="uid://dy5lbod712ygu" path="res://sprites/528.png" id="35_8ak76"]
+[ext_resource type="Texture2D" uid="uid://bfrr8ij1q35wg" path="res://sprites/529.png" id="36_g37tv"]
+[ext_resource type="Texture2D" uid="uid://duxw5agg8ig8j" path="res://sprites/536.png" id="37_v7l4u"]
+[ext_resource type="Texture2D" uid="uid://xbrwp1l4xom0" path="res://sprites/542.png" id="38_8ak76"]
+[ext_resource type="Texture2D" uid="uid://cm10c1iadr4ta" path="res://sprites/541.png" id="39_g37tv"]
+[ext_resource type="Texture2D" uid="uid://c2qpb1vcidajs" path="res://sprites/530.png" id="40_g37tv"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aq3rn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_fejoa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ihsiw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_kjht6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_jr06i")
+}],
+"loop": true,
+"name": &"Main",
+"speed": 5.0
+}]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8iem5"]
+shader = ExtResource("2_vnyow")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r5bdq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_dktgi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_6kauu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_k2ylk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_j8kuo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_6xi7r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_810t4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_pkbjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_g70sg")
+}],
+"loop": true,
+"name": &"default",
+"speed": 60.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e6t28"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_8iem5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_r5bdq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_xrm6n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_yti7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_8bp78")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_ihsiw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_kjht6")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xrm6n"]
+font = ExtResource("13_pkksy")
+font_size = 47
+
+[sub_resource type="LabelSettings" id="LabelSettings_yti7a"]
+font = ExtResource("13_pkksy")
+font_size = 22
+
+[sub_resource type="LabelSettings" id="LabelSettings_8bp78"]
+font = ExtResource("13_pkksy")
+font_size = 24
+
+[sub_resource type="LabelSettings" id="LabelSettings_wue80"]
+font = ExtResource("13_pkksy")
+font_size = 24
+
+[sub_resource type="LabelSettings" id="LabelSettings_bt07y"]
+font = ExtResource("28_caad6")
+font_size = 22
+
+[sub_resource type="Animation" id="Animation_v7l4u"]
+resource_name = "CustomFade"
+length = 1.0333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CustomNight:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CustomNight:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 1.0333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_6xi7r"]
+resource_name = "NewsFade"
+length = 9.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("NewspaperSequence/Newspaper:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 7, 9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_pkbjc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("NewspaperSequence/Newspaper:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CustomNight:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CustomNight:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_g70sg"]
+_data = {
+&"CustomFade": SubResource("Animation_v7l4u"),
+&"NewsFade": SubResource("Animation_6xi7r"),
+&"RESET": SubResource("Animation_pkbjc")
+}
+
+[sub_resource type="Animation" id="Animation_r5bdq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Static/ScrollingStatic:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -376)]
+}
+
+[sub_resource type="Animation" id="Animation_xrm6n"]
+resource_name = "new_animation"
+length = 20.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Static/ScrollingStatic:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 20),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -376), Vector2(0, 376)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yti7a"]
+_data = {
+&"RESET": SubResource("Animation_r5bdq"),
+&"new_animation": SubResource("Animation_xrm6n")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_o5551"]
+font = ExtResource("13_pkksy")
+font_size = 47
+
+[sub_resource type="LabelSettings" id="LabelSettings_n88vr"]
+font = ExtResource("13_pkksy")
+font_size = 37
+
+[sub_resource type="LabelSettings" id="LabelSettings_hlv8r"]
+font = ExtResource("13_pkksy")
+font_size = 33
+
+[sub_resource type="LabelSettings" id="LabelSettings_0yttc"]
+font = ExtResource("13_pkksy")
+font_size = 64
+
+[node name="MainGameMenu" type="Node2D" unique_id=627904759]
+script = ExtResource("1_dktgi")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2030657733]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
+[node name="FreddyMenu" type="AnimatedSprite2D" parent="." unique_id=522430226]
+position = Vector2(640, 360)
+sprite_frames = SubResource("SpriteFrames_aq3rn")
+animation = &"Main"
+script = ExtResource("3_xrm6n")
+
+[node name="TwitchRest" type="Timer" parent="FreddyMenu" unique_id=1327311014]
+one_shot = true
+
+[node name="TwitchTime" type="Timer" parent="FreddyMenu" unique_id=612819585]
+wait_time = 0.07
+one_shot = true
+
+[node name="Fade" type="Timer" parent="FreddyMenu" unique_id=49587571]
+wait_time = 0.5
+autostart = true
+
+[node name="Static" type="AnimatedSprite2D" parent="." unique_id=939319511]
+modulate = Color(1, 1, 1, 0.5137255)
+material = SubResource("ShaderMaterial_8iem5")
+position = Vector2(640, 360)
+sprite_frames = SubResource("SpriteFrames_r5bdq")
+autoplay = "default"
+frame = 7
+frame_progress = 0.083966754
+
+[node name="ScrollingStatic" type="Sprite2D" parent="Static" unique_id=900093901]
+position = Vector2(0, -376)
+texture = ExtResource("19_jr06i")
+
+[node name="StaticLayer2" type="AnimatedSprite2D" parent="Static" unique_id=1357489010]
+sprite_frames = SubResource("SpriteFrames_e6t28")
+autoplay = "default"
+frame_progress = 0.7703704
+
+[node name="Menu" type="Sprite2D" parent="." unique_id=2080132811]
+visible = false
+modulate = Color(1, 1, 1, 0.39215687)
+position = Vector2(639, 361)
+texture = ExtResource("24_jr06i")
+
+[node name="Title" type="Sprite2D" parent="." unique_id=1974665405]
+position = Vector2(275, 185)
+texture = ExtResource("12_oidps")
+
+[node name="tx_newgame" type="Label" parent="." unique_id=2018507631]
+offset_left = 171.0
+offset_top = 401.0
+offset_right = 382.0
+offset_bottom = 450.0
+text = "KEY_NEWGAME"
+label_settings = SubResource("LabelSettings_xrm6n")
+
+[node name="tx_continue" type="Label" parent="." unique_id=788194118]
+offset_left = 171.0
+offset_top = 472.0
+offset_right = 382.0
+offset_bottom = 521.0
+text = "KEY_CONTINUE"
+label_settings = SubResource("LabelSettings_xrm6n")
+
+[node name="tx_sixthnight" type="Label" parent="." unique_id=61685974]
+visible = false
+offset_left = 169.0
+offset_top = 546.0
+offset_right = 402.0
+offset_bottom = 595.0
+text = "KEY_SIXTHNIGHT"
+label_settings = SubResource("LabelSettings_xrm6n")
+
+[node name="tx_customnight" type="Label" parent="." unique_id=438883396]
+visible = false
+offset_left = 168.0
+offset_top = 614.0
+offset_right = 478.0
+offset_bottom = 663.0
+text = "KEY_CUSTOMNIGHT"
+label_settings = SubResource("LabelSettings_xrm6n")
+
+[node name="Star1" type="Sprite2D" parent="." unique_id=1783034489]
+visible = false
+texture_filter = 2
+position = Vector2(201, 338)
+texture = ExtResource("27_e6t28")
+
+[node name="Star2" type="Sprite2D" parent="." unique_id=172395748]
+visible = false
+texture_filter = 2
+position = Vector2(277, 338)
+texture = ExtResource("27_e6t28")
+
+[node name="Star3" type="Sprite2D" parent="." unique_id=948870255]
+visible = false
+texture_filter = 2
+position = Vector2(352, 338)
+texture = ExtResource("27_e6t28")
+
+[node name="tx_credits" type="Label" parent="." unique_id=792632646]
+offset_left = 1060.0
+offset_top = 574.0
+offset_right = 1271.0
+offset_bottom = 623.0
+text = "KEY_CREDITBUTTON"
+label_settings = SubResource("LabelSettings_xrm6n")
+horizontal_alignment = 2
+
+[node name="tx_settings" type="Label" parent="." unique_id=1451511248]
+offset_left = 1056.0
+offset_top = 616.0
+offset_right = 1267.0
+offset_bottom = 665.0
+text = "KEY_SETTINGS"
+label_settings = SubResource("LabelSettings_xrm6n")
+
+[node name="tx_copyright" type="Label" parent="." unique_id=760259424]
+offset_left = 982.0
+offset_top = 666.0
+offset_right = 1273.0
+offset_bottom = 689.0
+text = "©2014-2026 Scott Cawthon"
+label_settings = SubResource("LabelSettings_yti7a")
+
+[node name="tx_copyright3" type="Label" parent="." unique_id=1434986858]
+visible = false
+offset_left = 1044.0
+offset_top = 689.0
+offset_right = 1335.0
+offset_bottom = 712.0
+text = "©2014 Scott Cawthon"
+label_settings = SubResource("LabelSettings_yti7a")
+
+[node name="tx_copyright2" type="Label" parent="." unique_id=1314049872]
+offset_left = 874.0
+offset_top = 688.0
+offset_right = 1273.0
+offset_bottom = 711.0
+text = "Reimplementation by ChemicalMoron"
+label_settings = SubResource("LabelSettings_yti7a")
+horizontal_alignment = 2
+
+[node name="tx_ver" type="Label" parent="." unique_id=313650186]
+offset_left = 26.0
+offset_top = 685.0
+offset_right = 256.0
+offset_bottom = 710.0
+text = "v 1.132"
+label_settings = SubResource("LabelSettings_8bp78")
+
+[node name="tx_night" type="Label" parent="." unique_id=154103184]
+visible = false
+offset_left = 174.0
+offset_top = 515.0
+offset_right = 244.0
+offset_bottom = 542.0
+text = "Night"
+label_settings = SubResource("LabelSettings_wue80")
+
+[node name="tx_nightdisplay" type="Label" parent="tx_night" unique_id=442539240]
+layout_mode = 0
+offset_left = 75.0
+offset_top = 1.0
+offset_right = 88.0
+offset_bottom = 24.0
+text = "1"
+label_settings = SubResource("LabelSettings_bt07y")
+
+[node name="Arrow" type="Label" parent="." unique_id=1149323162]
+offset_left = 93.0
+offset_top = -58.0
+offset_right = 145.0
+offset_bottom = -9.0
+text = ">>"
+label_settings = SubResource("LabelSettings_xrm6n")
+metadata/_edit_use_anchors_ = true
+
+[node name="bt_newgame" type="Button" parent="." unique_id=1023045242]
+modulate = Color(1, 1, 1, 0)
+offset_left = 172.0
+offset_top = 403.0
+offset_right = 377.0
+offset_bottom = 439.0
+
+[node name="bt_continue" type="Button" parent="." unique_id=408647862]
+modulate = Color(1, 1, 1, 0)
+offset_left = 172.0
+offset_top = 474.0
+offset_right = 377.0
+offset_bottom = 510.0
+
+[node name="bt_sixthnight" type="Button" parent="." unique_id=6915815]
+visible = false
+modulate = Color(1, 1, 1, 0)
+offset_left = 172.0
+offset_top = 548.0
+offset_right = 401.0
+offset_bottom = 584.0
+
+[node name="bt_customnight" type="Button" parent="." unique_id=435374756]
+visible = false
+modulate = Color(1, 1, 1, 0)
+offset_left = 169.0
+offset_top = 616.0
+offset_right = 479.0
+offset_bottom = 652.0
+
+[node name="bt_credits" type="Button" parent="." unique_id=1870845544]
+modulate = Color(1, 1, 1, 0)
+offset_left = 1065.0
+offset_top = 576.0
+offset_right = 1271.0
+offset_bottom = 616.0
+
+[node name="bt_settings" type="Button" parent="." unique_id=911082004]
+modulate = Color(1, 1, 1, 0)
+offset_left = 1056.0
+offset_top = 616.0
+offset_right = 1264.0
+offset_bottom = 664.0
+
+[node name="ARROWPOSITIONS" type="Label" parent="." unique_id=1698157932]
+offset_left = -363.0
+offset_top = 216.0
+offset_right = -138.0
+offset_bottom = 239.0
+text = "ARROW POSITION REMINDER
+1: 398 Y
+2: 470 Y
+OUT: -58 Y"
+
+[node name="mus_menu" type="AudioStreamPlayer" parent="." unique_id=1259226305]
+stream = ExtResource("15_6kauu")
+autoplay = true
+
+[node name="sfx_changeoption" type="AudioStreamPlayer" parent="." unique_id=1044936355]
+stream = ExtResource("16_k2ylk")
+autoplay = true
+
+[node name="sfx_static" type="AudioStreamPlayer" parent="." unique_id=1932965731]
+stream = ExtResource("25_r5bdq")
+autoplay = true
+
+[node name="NewspaperSequence" type="Node2D" parent="." unique_id=384383291]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="NewspaperSequence" unique_id=2126406645]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(1, 1, 1, 0)
+
+[node name="Newspaper" type="Sprite2D" parent="NewspaperSequence" unique_id=2019411251]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(640, 360)
+texture = ExtResource("17_j8kuo")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1474617848]
+libraries/ = SubResource("AnimationLibrary_g70sg")
+
+[node name="Timers" type="Node2D" parent="." unique_id=1510077003]
+
+[node name="NewspaperEnd" type="Timer" parent="Timers" unique_id=1229819121]
+wait_time = 9.0
+one_shot = true
+
+[node name="StaticScroll" type="AnimationPlayer" parent="." unique_id=928735437]
+libraries/ = SubResource("AnimationLibrary_yti7a")
+autoplay = &"new_animation"
+
+[node name="CustomNight" type="Node2D" parent="." unique_id=1461617613]
+visible = false
+modulate = Color(1, 1, 1, 0)
+script = ExtResource("33_v7l4u")
+
+[node name="ColorRect" type="ColorRect" parent="CustomNight" unique_id=1956853202]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
+[node name="cnreference" type="Sprite2D" parent="CustomNight" unique_id=2012035743]
+visible = false
+modulate = Color(1, 1, 1, 0.3882353)
+position = Vector2(638, 327)
+texture = ExtResource("33_0yttc")
+
+[node name="Freddy_CNIcon" type="Sprite2D" parent="CustomNight" unique_id=1445145877]
+position = Vector2(218, 287)
+texture = ExtResource("34_fvpqw")
+
+[node name="Bonnie_CNIcon" type="Sprite2D" parent="CustomNight" unique_id=58320021]
+position = Vector2(503, 287)
+texture = ExtResource("35_8ak76")
+
+[node name="Chica_CNIcon" type="Sprite2D" parent="CustomNight" unique_id=1265500852]
+position = Vector2(782, 287)
+texture = ExtResource("36_g37tv")
+
+[node name="Foxy_CNIcon" type="Sprite2D" parent="CustomNight" unique_id=1405695755]
+position = Vector2(1057, 287)
+texture = ExtResource("37_v7l4u")
+
+[node name="FreddyCNText" type="Label" parent="CustomNight" unique_id=962956896]
+offset_left = 140.0
+offset_top = 116.0
+offset_right = 285.0
+offset_bottom = 161.0
+text = "Freddy"
+label_settings = SubResource("LabelSettings_o5551")
+
+[node name="BonnieCNText" type="Label" parent="CustomNight" unique_id=1520787279]
+offset_left = 425.0
+offset_top = 116.0
+offset_right = 580.0
+offset_bottom = 164.0
+text = "Bonnie"
+label_settings = SubResource("LabelSettings_o5551")
+
+[node name="ChicaCNText" type="Label" parent="CustomNight" unique_id=984492787]
+offset_left = 714.0
+offset_top = 116.0
+offset_right = 843.0
+offset_bottom = 164.0
+text = "Chica"
+label_settings = SubResource("LabelSettings_o5551")
+
+[node name="FoxyCNText" type="Label" parent="CustomNight" unique_id=838315111]
+offset_left = 1004.0
+offset_top = 116.0
+offset_right = 1133.0
+offset_bottom = 164.0
+text = "Foxy"
+label_settings = SubResource("LabelSettings_o5551")
+
+[node name="FreddyAILevelText" type="Label" parent="CustomNight" unique_id=735998955]
+offset_left = 115.0
+offset_top = 422.0
+offset_right = 318.0
+offset_bottom = 460.0
+text = "A.I. Level"
+label_settings = SubResource("LabelSettings_n88vr")
+
+[node name="BonnieAILevelText" type="Label" parent="CustomNight" unique_id=1386144753]
+offset_left = 399.0
+offset_top = 422.0
+offset_right = 602.0
+offset_bottom = 460.0
+text = "A.I. Level"
+label_settings = SubResource("LabelSettings_n88vr")
+
+[node name="ChicaAILevelText" type="Label" parent="CustomNight" unique_id=1463023884]
+offset_left = 681.0
+offset_top = 422.0
+offset_right = 884.0
+offset_bottom = 460.0
+text = "A.I. Level"
+label_settings = SubResource("LabelSettings_n88vr")
+
+[node name="FoxyAILevelText" type="Label" parent="CustomNight" unique_id=968699157]
+offset_left = 957.0
+offset_top = 422.0
+offset_right = 1160.0
+offset_bottom = 460.0
+text = "A.I. Level"
+label_settings = SubResource("LabelSettings_n88vr")
+
+[node name="CustomizeText" type="Label" parent="CustomNight" unique_id=1398476031]
+offset_left = 448.0
+offset_top = 37.0
+offset_right = 836.0
+offset_bottom = 85.0
+text = "Customize Night"
+label_settings = SubResource("LabelSettings_o5551")
+
+[node name="DifficultyText" type="Label" parent="CustomNight" unique_id=686000061]
+offset_left = 109.0
+offset_top = 652.0
+offset_right = 943.0
+offset_bottom = 690.0
+text = "(0-2)easy  (3-6)med  (7-12)hard (13-20)extreme"
+label_settings = SubResource("LabelSettings_hlv8r")
+
+[node name="FreddyAI" type="Label" parent="CustomNight" unique_id=363199172]
+offset_left = 192.0
+offset_top = 467.0
+offset_right = 267.0
+offset_bottom = 532.0
+text = "1"
+label_settings = SubResource("LabelSettings_0yttc")
+horizontal_alignment = 2
+
+[node name="BonnieAI" type="Label" parent="CustomNight" unique_id=804846543]
+offset_left = 474.0
+offset_top = 468.0
+offset_right = 549.0
+offset_bottom = 533.0
+text = "3"
+label_settings = SubResource("LabelSettings_0yttc")
+horizontal_alignment = 2
+
+[node name="ChicaAI" type="Label" parent="CustomNight" unique_id=2036138051]
+offset_left = 756.0
+offset_top = 468.0
+offset_right = 831.0
+offset_bottom = 533.0
+text = "3"
+label_settings = SubResource("LabelSettings_0yttc")
+horizontal_alignment = 2
+
+[node name="FoxyAI" type="Label" parent="CustomNight" unique_id=588725024]
+offset_left = 1037.0
+offset_top = 467.0
+offset_right = 1112.0
+offset_bottom = 532.0
+text = "1"
+label_settings = SubResource("LabelSettings_0yttc")
+horizontal_alignment = 2
+
+[node name="Buttons" type="Node2D" parent="CustomNight" unique_id=281966451]
+
+[node name="Freddy" type="Node2D" parent="CustomNight/Buttons" unique_id=127461032]
+
+[node name="L" type="Sprite2D" parent="CustomNight/Buttons/Freddy" unique_id=857903111]
+position = Vector2(134, 496)
+texture = ExtResource("38_8ak76")
+
+[node name="R" type="Sprite2D" parent="CustomNight/Buttons/Freddy" unique_id=2094285551]
+position = Vector2(300, 496)
+texture = ExtResource("39_g37tv")
+
+[node name="FAddOne" type="Button" parent="CustomNight/Buttons/Freddy" unique_id=2107122549]
+modulate = Color(1, 1, 1, 0)
+offset_left = 282.0
+offset_top = 470.0
+offset_right = 317.0
+offset_bottom = 522.0
+
+[node name="FRemoveOne" type="Button" parent="CustomNight/Buttons/Freddy" unique_id=1763079973]
+modulate = Color(1, 1, 1, 0)
+offset_left = 116.0
+offset_top = 470.0
+offset_right = 151.0
+offset_bottom = 522.0
+
+[node name="Bonnie" type="Node2D" parent="CustomNight/Buttons" unique_id=1277323707]
+
+[node name="L" type="Sprite2D" parent="CustomNight/Buttons/Bonnie" unique_id=1938373330]
+position = Vector2(418, 496)
+texture = ExtResource("38_8ak76")
+
+[node name="R" type="Sprite2D" parent="CustomNight/Buttons/Bonnie" unique_id=1270079305]
+position = Vector2(582, 496)
+texture = ExtResource("39_g37tv")
+
+[node name="BAddOne" type="Button" parent="CustomNight/Buttons/Bonnie" unique_id=862128293]
+modulate = Color(1, 1, 1, 0)
+offset_left = 564.0
+offset_top = 470.0
+offset_right = 599.0
+offset_bottom = 522.0
+
+[node name="BRemoveOne" type="Button" parent="CustomNight/Buttons/Bonnie" unique_id=772163594]
+modulate = Color(1, 1, 1, 0)
+offset_left = 400.0
+offset_top = 470.0
+offset_right = 435.0
+offset_bottom = 522.0
+
+[node name="Chica" type="Node2D" parent="CustomNight/Buttons" unique_id=411649087]
+
+[node name="L" type="Sprite2D" parent="CustomNight/Buttons/Chica" unique_id=1314985416]
+position = Vector2(702, 496)
+texture = ExtResource("38_8ak76")
+
+[node name="R" type="Sprite2D" parent="CustomNight/Buttons/Chica" unique_id=562385374]
+position = Vector2(865, 496)
+texture = ExtResource("39_g37tv")
+
+[node name="CAddOne" type="Button" parent="CustomNight/Buttons/Chica" unique_id=159434000]
+modulate = Color(1, 1, 1, 0)
+offset_left = 847.0
+offset_top = 470.0
+offset_right = 882.0
+offset_bottom = 522.0
+
+[node name="CRemoveOne" type="Button" parent="CustomNight/Buttons/Chica" unique_id=481415028]
+modulate = Color(1, 1, 1, 0)
+offset_left = 684.0
+offset_top = 470.0
+offset_right = 719.0
+offset_bottom = 522.0
+
+[node name="Foxy" type="Node2D" parent="CustomNight/Buttons" unique_id=1355453823]
+
+[node name="L" type="Sprite2D" parent="CustomNight/Buttons/Foxy" unique_id=2002697635]
+position = Vector2(981, 496)
+texture = ExtResource("38_8ak76")
+
+[node name="R" type="Sprite2D" parent="CustomNight/Buttons/Foxy" unique_id=195134938]
+position = Vector2(1143, 496)
+texture = ExtResource("39_g37tv")
+
+[node name="FXAddOne" type="Button" parent="CustomNight/Buttons/Foxy" unique_id=1456411707]
+modulate = Color(1, 1, 1, 0)
+offset_left = 1125.0
+offset_top = 470.0
+offset_right = 1160.0
+offset_bottom = 522.0
+
+[node name="FXRemoveOne" type="Button" parent="CustomNight/Buttons/Foxy" unique_id=22241102]
+modulate = Color(1, 1, 1, 0)
+offset_left = 963.0
+offset_top = 470.0
+offset_right = 998.0
+offset_bottom = 522.0
+
+[node name="ReadySprite" type="Sprite2D" parent="CustomNight" unique_id=2131532308]
+position = Vector2(1142, 657)
+texture = ExtResource("40_g37tv")
+
+[node name="StartCustomNight" type="Button" parent="CustomNight" unique_id=776546005]
+modulate = Color(1, 1, 1, 0)
+offset_left = 1048.0
+offset_top = 628.0
+offset_right = 1235.0
+offset_bottom = 686.0
+
+[connection signal="timeout" from="FreddyMenu/TwitchRest" to="FreddyMenu" method="_on_twitch_rest_timeout"]
+[connection signal="timeout" from="FreddyMenu/TwitchTime" to="FreddyMenu" method="_on_twitch_time_timeout"]
+[connection signal="timeout" from="FreddyMenu/Fade" to="FreddyMenu" method="_on_fade_timeout"]
+[connection signal="mouse_entered" from="bt_newgame" to="." method="_on_bt_newgame_mouse_entered"]
+[connection signal="mouse_exited" from="bt_newgame" to="." method="_on_bt_newgame_mouse_exited"]
+[connection signal="pressed" from="bt_newgame" to="." method="_on_bt_newgame_pressed"]
+[connection signal="mouse_entered" from="bt_continue" to="." method="_on_bt_continue_mouse_entered"]
+[connection signal="mouse_exited" from="bt_continue" to="." method="_on_bt_continue_mouse_exited"]
+[connection signal="pressed" from="bt_continue" to="." method="_on_bt_continue_pressed"]
+[connection signal="mouse_entered" from="bt_sixthnight" to="." method="_on_bt_sixthnight_mouse_entered"]
+[connection signal="mouse_exited" from="bt_sixthnight" to="." method="_on_bt_sixthnight_mouse_exited"]
+[connection signal="pressed" from="bt_sixthnight" to="." method="_on_bt_sixthnight_pressed"]
+[connection signal="mouse_entered" from="bt_customnight" to="." method="_on_bt_customnight_mouse_entered"]
+[connection signal="mouse_exited" from="bt_customnight" to="." method="_on_bt_customnight_mouse_exited"]
+[connection signal="pressed" from="bt_customnight" to="." method="_on_bt_customnight_pressed"]
+[connection signal="pressed" from="bt_credits" to="." method="_on_bt_credits_pressed"]
+[connection signal="pressed" from="bt_settings" to="." method="_on_bt_settings_pressed"]
+[connection signal="timeout" from="Timers/NewspaperEnd" to="." method="_on_newspaper_end_timeout"]
+[connection signal="pressed" from="CustomNight/Buttons/Freddy/FAddOne" to="CustomNight" method="_on_f_add_one_pressed"]
+[connection signal="pressed" from="CustomNight/Buttons/Freddy/FRemoveOne" to="CustomNight" method="_on_f_remove_one_pressed"]
+[connection signal="pressed" from="CustomNight/Buttons/Bonnie/BAddOne" to="CustomNight" method="_on_b_add_one_pressed"]
+[connection signal="pressed" from="CustomNight/Buttons/Bonnie/BRemoveOne" to="CustomNight" method="_on_b_remove_one_pressed"]
+[connection signal="pressed" from="CustomNight/Buttons/Chica/CAddOne" to="CustomNight" method="_on_c_add_one_pressed"]
+[connection signal="pressed" from="CustomNight/Buttons/Chica/CRemoveOne" to="CustomNight" method="_on_c_remove_one_pressed"]
+[connection signal="pressed" from="CustomNight/Buttons/Foxy/FXAddOne" to="CustomNight" method="_on_fx_add_one_pressed"]
+[connection signal="pressed" from="CustomNight/Buttons/Foxy/FXRemoveOne" to="CustomNight" method="_on_fx_remove_one_pressed"]
+[connection signal="pressed" from="CustomNight/StartCustomNight" to="CustomNight" method="_on_start_custom_night_pressed"]

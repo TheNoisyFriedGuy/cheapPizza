@@ -1,0 +1,69 @@
+----------------------------------------------------------------------------------------------
+		   /$$                                     /$$$$$$$  /$$                              
+		  | $$                                    | $$__  $$|__/                              
+  /$$$$$$$| $$$$$$$   /$$$$$$   /$$$$$$   /$$$$$$ | $$  \ $$ /$$ /$$$$$$$$ /$$$$$$$$  /$$$$$$ 
+ /$$_____/| $$__  $$ /$$__  $$ |____  $$ /$$__  $$| $$$$$$$/| $$|____ /$$/|____ /$$/ |____  $$
+| $$      | $$  \ $$| $$$$$$$$  /$$$$$$$| $$  \ $$| $$____/ | $$   /$$$$/    /$$$$/   /$$$$$$$
+| $$      | $$  | $$| $$_____/ /$$__  $$| $$  | $$| $$      | $$  /$$__/    /$$__/   /$$__  $$
+|  $$$$$$$| $$  | $$|  $$$$$$$|  $$$$$$$| $$$$$$$/| $$      | $$ /$$$$$$$$ /$$$$$$$$|  $$$$$$$
+ \_______/|__/  |__/ \_______/ \_______/| $$____/ |__/      |__/|________/|________/ \_______/
+										| $$                                                  
+										| $$                                                  
+										|__/                                                  
+								(v1.0012-A1-066) June 6, 2026
+----------------------------------------------------------------------------------------------
+
+----------------INSTALLATION, RIPPING, IMPORTING, AND BASIC SETUP INSTRUCTIONS----------------
+
+-----------------------------------------INSTALLATION-----------------------------------------
+* Make sure to check everything is in the root folder, like this:
+	YourProject/
+		debug/
+		references/
+		resources/
+		scenes/
+		shaders/
+		sounds/
+		source/
+		sprites/
+		Consolas.ttf
+		icon.png
+		LCDSolid.ttf
+		RELEASE.txt
+
+--------------------------------------------RIPPING--------------------------------------------
+* Download NebulaFD by AITYUnivers here: https://github.com/AITYunivers/NebulaFD
+ (WARNING: YOU FORCEDLY NEED NEBULAFD, OTHERWISE, THE SPRITE INDEX CAN MESS UP)
+* Get your Five Nights at Freddy's EXE File (v1.132, MD5 d926fee3666c1c854a475a9766ad7ff7)
+* Open NebulaFD, and drag your Five Nights at Freddy's EXE into the window.
+* Select either Auto-Detect or Normal EXE.
+* Select Asset Dumper by moving with the arrow keys, then press space and enter.
+* Select Images and Sounds.
+* After it's finished, quit the program, go to Dumps, and open the FNaF Folder.
+* Copy all images to sprites/, and all sounds to sounds/, NOT THE FOLDERS, Only the contents.
+
+--------------------------------------------IMPORTING-------------------------------------------
+* After opening the project (WITH Godot 4.6.0), Let the editor import everything.
+* If you perhaps have errors with imports (specially audio) Go to the last line in this txt.
+
+* TROUBLESHOOTING BELOW
+T: My scenes have missing dependencies!
+A: Make sure everything is in it's respective folder. Read line 44.
+
+T: Audio doesn't loop!
+A: Select the ambient sounds, go to Import, and select forward on loop mode.
+
+T: Sprites don't appear!
+A: Reimport the entire project or replace them manually.
+
+So, what does this reimplementation include?
+-Remastered Sprites Support
+-Native Strings support via CSV instead of Pre-Rendered Strings
+-Translation support via CSV
+-Plushies and content from FNaF 1 Remasters
+-Partial Keyboard and Controller support
+-Partial included spanish and full english support
+-3 Window modes
+-Organized code with organized scenes too
+-Easy to mod
+-Modding support (SOON)

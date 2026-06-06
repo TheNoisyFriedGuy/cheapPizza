@@ -1,0 +1,228 @@
+[gd_scene format=3 uid="uid://liesfreuusc8"]
+
+[ext_resource type="Script" uid="uid://0r1hwjjg50a7" path="res://source/DebugInfo.gd" id="1_ob8p2"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_4t88r"]
+outline_size = 4
+outline_color = Color(1, 0, 0, 1)
+
+[node name="DebugInfo" type="Node2D" unique_id=593793230]
+script = ExtResource("1_ob8p2")
+
+[node name="DebugMenu" type="Node2D" parent="." unique_id=1703244958]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="DebugMenu" unique_id=1908240156]
+offset_left = 121.0
+offset_right = 1142.0
+offset_bottom = 81.0
+color = Color(0, 0, 0, 0.28627452)
+
+[node name="BonnieLocationText" type="Label" parent="DebugMenu" unique_id=1456413832]
+offset_left = 138.0
+offset_top = 39.0
+offset_right = 259.0
+offset_bottom = 62.0
+text = "BonnieLocation"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="BonnieLocationDebug" type="Label" parent="DebugMenu" unique_id=259916143]
+offset_left = 264.0
+offset_top = 40.0
+offset_right = 274.0
+offset_bottom = 63.0
+text = "0"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="CanBonnieJumpscareText" type="Label" parent="DebugMenu" unique_id=1476884089]
+offset_left = 138.0
+offset_top = 54.0
+offset_right = 260.0
+offset_bottom = 77.0
+text = "CanBJumpscare"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="CanBonnieJumpscare" type="Label" parent="DebugMenu" unique_id=1926923571]
+offset_left = 264.0
+offset_top = 55.0
+offset_right = 301.0
+offset_bottom = 78.0
+text = "false"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="BonnieAIDebugText" type="Label" parent="DebugMenu" unique_id=13125580]
+offset_left = 138.0
+offset_top = 24.0
+offset_right = 208.0
+offset_bottom = 47.0
+text = "BonnieAI"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="DebugInfoText" type="Label" parent="DebugMenu" unique_id=1023053397]
+offset_left = 122.0
+offset_top = 1.0
+offset_right = 207.0
+offset_bottom = 24.0
+text = "Debug Info"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="BonnieAIDebug" type="Label" parent="DebugMenu" unique_id=782302126]
+offset_left = 211.0
+offset_top = 24.0
+offset_right = 221.0
+offset_bottom = 47.0
+text = "0"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="ChicaAIDebugText" type="Label" parent="DebugMenu" unique_id=2130555975]
+offset_left = 283.0
+offset_top = 24.0
+offset_right = 353.0
+offset_bottom = 47.0
+text = "ChicaAI"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="ChicaAIDebug" type="Label" parent="DebugMenu" unique_id=723826390]
+offset_left = 344.0
+offset_top = 24.0
+offset_right = 354.0
+offset_bottom = 47.0
+text = "0"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="ChicaLocationText" type="Label" parent="DebugMenu" unique_id=118242785]
+offset_left = 283.0
+offset_top = 39.0
+offset_right = 404.0
+offset_bottom = 62.0
+text = "ChicaLocation"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="ChicaLocationDebug" type="Label" parent="DebugMenu" unique_id=856097759]
+offset_left = 395.0
+offset_top = 40.0
+offset_right = 405.0
+offset_bottom = 63.0
+text = "0"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="CanChicaJumpscareText" type="Label" parent="DebugMenu" unique_id=681947171]
+offset_left = 301.0
+offset_top = 55.0
+offset_right = 423.0
+offset_bottom = 78.0
+text = "CanCJumpscare"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="CanChicaJumpscare" type="Label" parent="DebugMenu" unique_id=1968118129]
+offset_left = 427.0
+offset_top = 55.0
+offset_right = 464.0
+offset_bottom = 78.0
+text = "false"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="FreddyAIDebugText" type="Label" parent="DebugMenu" unique_id=1660873206]
+offset_left = 448.0
+offset_top = 24.0
+offset_right = 518.0
+offset_bottom = 47.0
+text = "FreddyAI"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="FreddyAIDebug" type="Label" parent="DebugMenu" unique_id=1439900567]
+offset_left = 519.0
+offset_top = 24.0
+offset_right = 529.0
+offset_bottom = 47.0
+text = "0"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="FreddyLocationText" type="Label" parent="DebugMenu" unique_id=1174191412]
+offset_left = 448.0
+offset_top = 39.0
+offset_right = 569.0
+offset_bottom = 62.0
+text = "FreddyLocation"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="FreddyLocationDebug" type="Label" parent="DebugMenu" unique_id=588740175]
+offset_left = 570.0
+offset_top = 40.0
+offset_right = 589.0
+offset_bottom = 63.0
+text = "0"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="FoxyAIDebugText" type="Label" parent="DebugMenu" unique_id=1721088396]
+offset_left = 634.0
+offset_top = 39.0
+offset_right = 704.0
+offset_bottom = 62.0
+text = "FoxyAI"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="FoxyAIDebug" type="Label" parent="DebugMenu" unique_id=1502298423]
+offset_left = 688.0
+offset_top = 39.0
+offset_right = 698.0
+offset_bottom = 62.0
+text = "0"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="FoxyStateDebugText" type="Label" parent="DebugMenu" unique_id=817784344]
+offset_left = 634.0
+offset_top = 54.0
+offset_right = 755.0
+offset_bottom = 77.0
+text = "FoxyState"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="FoxyStateDebug" type="Label" parent="DebugMenu" unique_id=2093509599]
+offset_left = 713.0
+offset_top = 54.0
+offset_right = 732.0
+offset_bottom = 77.0
+text = "0"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="CanFreddyJumpscareText" type="Label" parent="DebugMenu" unique_id=1488770988]
+offset_left = 466.0
+offset_top = 55.0
+offset_right = 588.0
+offset_bottom = 78.0
+text = "CanFJumpscare"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="CanFreddyJumpscare" type="Label" parent="DebugMenu" unique_id=2076651731]
+offset_left = 592.0
+offset_top = 55.0
+offset_right = 629.0
+offset_bottom = 78.0
+text = "false"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="DynamicAudioVolumeText" type="Label" parent="DebugMenu" unique_id=760671368]
+offset_left = 980.0
+offset_top = 57.0
+offset_right = 1080.0
+offset_bottom = 80.0
+text = "DynAudioVol"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="DynamicAudioVolume" type="Label" parent="DebugMenu" unique_id=681745200]
+offset_left = 1084.0
+offset_top = 57.0
+offset_right = 1141.0
+offset_bottom = 80.0
+text = "-80.0db"
+label_settings = SubResource("LabelSettings_4t88r")
+
+[node name="FPSInfo" type="Label" parent="DebugMenu" unique_id=96894179]
+offset_left = 980.0
+offset_top = 32.0
+offset_right = 1142.0
+offset_bottom = 55.0
+text = "FPS: 696761420"
+label_settings = SubResource("LabelSettings_4t88r")
+horizontal_alignment = 2

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cnqjir1mjpw0r"]
+
+[ext_resource type="Script" uid="uid://b43jncc6h4yrf" path="res://source/Loading.gd" id="1_jqyhx"]
+[ext_resource type="Texture2D" uid="uid://csgkrrln8iqg" path="res://sprites/482.png" id="2_x85qc"]
+
+[node name="Loading" type="Node2D" unique_id=1700717579]
+script = ExtResource("1_jqyhx")
+
+[node name="FakeLoad" type="Timer" parent="." unique_id=672254248]
+wait_time = 1.1
+one_shot = true
+autostart = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=390843320]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
+[node name="Clock" type="Sprite2D" parent="." unique_id=474145509]
+texture_filter = 2
+position = Vector2(1226, 677)
+texture = ExtResource("2_x85qc")
+
+[connection signal="timeout" from="FakeLoad" to="." method="_on_fake_load_timeout"]

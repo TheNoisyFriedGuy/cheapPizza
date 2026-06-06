@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bnrs4w4g1dpk6"]
+
+[ext_resource type="Script" uid="uid://cbtb68mo0isy0" path="res://source/GameOver.gd" id="1_4noiy"]
+[ext_resource type="Texture2D" uid="uid://b5w3tch56sysn" path="res://sprites/358.png" id="1_6bcno"]
+[ext_resource type="Texture2D" uid="uid://b41odq10negwa" path="res://sprites/471.png" id="2_qae0b"]
+[ext_resource type="PackedScene" uid="uid://liesfreuusc8" path="res://debug/DebugInfo.tscn" id="3_vuicl"]
+
+[node name="GameOver" type="Node2D" unique_id=1201615507]
+script = ExtResource("1_4noiy")
+
+[node name="358" type="Sprite2D" parent="." unique_id=1359445583]
+position = Vector2(640, 360)
+texture = ExtResource("1_6bcno")
+
+[node name="471" type="Sprite2D" parent="." unique_id=856690155]
+position = Vector2(1150, 674)
+texture = ExtResource("2_qae0b")
+
+[node name="DebugInfo" parent="." unique_id=593793230 instance=ExtResource("3_vuicl")]
+
+[node name="Timer" type="Timer" parent="." unique_id=1668842695]
+wait_time = 10.0
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
