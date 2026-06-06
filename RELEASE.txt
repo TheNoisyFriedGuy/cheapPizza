@@ -67,3 +67,10 @@ So, what does this reimplementation include?
 -Organized code with organized scenes too
 -Easy to mod
 -Modding support (SOON)
+
+MISSING CONTENT:
+	-Golden Freddy
+	-Some random events
+	-Minor Inaccuracies
+	-Etc
+	this is this project's first public release, so be patient.
