@@ -15,7 +15,7 @@ On the root folder, there are 2 folders named sprites and sounds, place each fna
 You'll need [Godot 4.6](https://godotengine.org/download/archive/4.6-stable/) to open this project. After placing each asset, open the project normally and let the engine import everything.
 
 # PROGRESS
-UI Elements have been finished and Gameplay just started development, Project is 16% done.
+Gameplay, UI, and more have been finished, Project is 98% done.
 
 # CREDITS
 Scott Cawthon - Five Nights at Freddy's,
