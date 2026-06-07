@@ -123,3 +123,7 @@ func Interrupt():
 
 func _on_cooldown_timeout() -> void:
 	$TempBlackout.hide()
+
+
+func _on_static_fade_timeout() -> void:
+	$Static.modulate.a = randf_range(0.3, 0.5)

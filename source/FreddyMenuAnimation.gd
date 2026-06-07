@@ -5,7 +5,7 @@ func _ready() -> void:
 
 func rest():
 	@warning_ignore("narrowing_conversion")
-	$TwitchRest.wait_time = randi_range(0.3, 4.0)
+	$TwitchRest.wait_time = randf_range(0.3, 4.0)
 	$TwitchRest.start()
 
 
@@ -15,7 +15,7 @@ func _on_twitch_rest_timeout() -> void:
 
 func twitch():
 	@warning_ignore("narrowing_conversion")
-	$TwitchTime.wait_time = randi_range(0.02, 0.07)
+	$TwitchTime.wait_time = randf_range(0.02, 0.07)
 	$TwitchTime.start()
 
 

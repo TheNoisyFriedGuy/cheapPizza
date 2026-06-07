@@ -993,6 +993,10 @@ stream = ExtResource("59_68bgj")
 [node name="ChicaKitchen" type="AudioStreamPlayer" parent="." unique_id=1206302935]
 stream = ExtResource("60_8typt")
 
+[node name="StaticFade" type="Timer" parent="." unique_id=1818759226]
+wait_time = 0.5
+autostart = true
+
 [connection signal="pressed" from="CameraButtons/Stage" to="." method="_on_stage_pressed"]
 [connection signal="pressed" from="CameraButtons/Dining" to="." method="_on_dining_pressed"]
 [connection signal="pressed" from="CameraButtons/Backstage" to="." method="_on_backstage_pressed"]
@@ -1005,3 +1009,4 @@ stream = ExtResource("60_8typt")
 [connection signal="pressed" from="CameraButtons/LCorner" to="." method="_on_l_corner_pressed"]
 [connection signal="pressed" from="CameraButtons/RCorner" to="." method="_on_r_corner_pressed"]
 [connection signal="timeout" from="Cooldown" to="." method="_on_cooldown_timeout"]
+[connection signal="timeout" from="StaticFade" to="." method="_on_static_fade_timeout"]
