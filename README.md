@@ -17,6 +17,9 @@ You'll need [Godot 4.6](https://godotengine.org/download/archive/4.6-stable/) to
 # PROGRESS
 Gameplay, UI, and more have been finished, Project is 100% done.
 
+# DISCLAIMER ABOUT AI USAGE
+only one shader uses AI and it's due to a mess up with a dev we already kicked tf out
+
 # CREDITS
 Scott Cawthon - Five Nights at Freddy's,
 ChemicalMoron and Chemical Interactive - This Reimplementation,
