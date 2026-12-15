@@ -1,41 +1,54 @@
-id,en,es
-KEY_NEWGAME,New Game,Nueva Partida
-KEY_CONTINUE,Continue,Continuar
-KEY_SIXTHNIGHT,6th Night,6ta Noche
-KEY_CUSTOMNIGHT,Custom Night,Noche Personalizada
-KEY_CREDITBUTTON,Credits,Creditos
-KEY_SETTINGS,Settings,Ajustes
-KEY_NIGHTONE,1st Night,1ra Noche
-KEY_NIGHTTWO,2nd Night,2da Noche
-KEY_NIGHTTHREE,3rd Night,3ra Noche
-KEY_NIGHTFOUR,4th Night,4ta Noche
-KEY_NIGHTFIVE,5th Night,5ta Noche
-KEY_NIGHTSIX,6th Night,6ta Noche
-KEY_NIGHTSEVEN,7th Night,7ma Noche
-KEY_POWER,Power left:,Energia:
-KEY_US,Usage:,Uso:
-KEY_NIT,Night,Noche
-KEY_SHOWSTAGE,Show Stage,Escenario
-KEY_DINING,Dining Area,Comedor
-KEY_BACKS,Backstage,Bastidores
-KEY_REST,Restrooms,Baños 
-KEY_COVE,Pirate Cove,Cueva Pirata
-KEY_CLOSET,Supply Closet,Suministros
-KEY_KITCHEN,Kitchen,Cocina
-KEY_LHALL,West Hall,Pasillo Oeste
-KEY_RHALL,East Hall,Pasillo Este
-KEY_LCORNER,W. Hall Corner,E. Pasillo Oeste
-KEY_RCORNER,E. Hall Corner,E. Pasillo Este
-KEY_WINDOWSET,Window Mode,Pantalla
-KEY_FULLSC,Fullscreen,Completa
-KEY_WINDOW,Windowed,Ventana
-KEY_BORDER,Borderless,Sin Bordes
-KEY_SPRITE,Sprites,Imagenes
-KEY_REMAST,Remastered,Remasterizadas
-KEY_ORIG,Original,Originales
-KEY_COMPARE,Comparison,Comparacion
-KEY_GAMESET,Game Settings,Ajustes de Juego
-KEY_CHRONO,Chronometer,Cronometro
-KEY_PERSPECTIVE,Perspective Shader,Efecto Panorama
-KEY_EXIT,Exit,Salir
-KEY_UNLOCKS,Unlocks,Extras
+id,en,es,pt_BR
+KEY_NEWGAME,New Game,Nueva Partida,Novo jogo
+KEY_CONTINUE,Continue,Continuar,Continuar
+KEY_SIXTHNIGHT,6th Night,6ta Noche,6a Noite
+KEY_CUSTOMNIGHT,Custom Night,Noche Personalizada,Noite Personalizada
+KEY_CREDITBUTTON,Credits,Creditos,Creditos
+KEY_SETTINGS,Settings,Ajustes,Config.
+KEY_NIGHTONE,1st Night,1ra Noche,1a Noite
+KEY_NIGHTTWO,2nd Night,2da Noche,2a Noite
+KEY_NIGHTTHREE,3rd Night,3ra Noche,3a Noite
+KEY_NIGHTFOUR,4th Night,4ta Noche,4a Noite
+KEY_NIGHTFIVE,5th Night,5ta Noche,5a Noite
+KEY_NIGHTSIX,6th Night,6ta Noche,6a Noite
+KEY_NIGHTSEVEN,7th Night,7ma Noche,7a Noite
+KEY_POWER,Power left:,Energia:,Energia:
+KEY_US,Usage:,Uso:,Uso:
+KEY_NIT,Night,Noche,Noite
+KEY_SHOWSTAGE,Show Stage,Escenario,Palco de Shows
+KEY_DINING,Dining Area,Comedor,Área de Jantar
+KEY_BACKS,Backstage,Bastidores,Bastidores
+KEY_REST,Restrooms,Baños ,Banheiros
+KEY_COVE,Pirate Cove,Cueva Pirata,Enseada do Pirata
+KEY_CLOSET,Supply Closet,Suministros,Armário de Suprimentos
+KEY_KITCHEN,Kitchen,Cocina,Cozinha
+KEY_LHALL,West Hall,Pasillo Oeste,Corredor Oeste
+KEY_RHALL,East Hall,Pasillo Este,Corredor Leste
+KEY_LCORNER,W. Hall Corner,E. Pasillo Oeste,C. Do Corredor Oeste
+KEY_RCORNER,E. Hall Corner,E. Pasillo Este,C. Do Corredor Leste
+KEY_WINDOWSET,Window Mode,Pantalla,Tela
+KEY_FULLSC,Fullscreen,Completa,Completo
+KEY_WINDOW,Windowed,Ventana,Janela
+KEY_BORDER,Borderless,Sin Bordes,Sem Borda
+KEY_SPRITE,Sprites,Imagenes,Imagens
+KEY_REMAST,Remastered,Remaster.,Remaster.
+KEY_ORIG,Original,Originales,Original
+KEY_COMPARE,Comparison,Comparacion,Remaster.
+KEY_GAMESET,Game Settings,Ajustes de Juego,Jogo
+KEY_CHRONO,Chronometer,Cronometro,Cronômetro
+KEY_PERSPECTIVE,Perspective Shader,Efecto Panorama,Efeito Panorama
+KEY_EXIT,Exit,Salir,Sair
+KEY_UNLOCKS,Unlocks,Extras,Extras
+KEY_ASPECTRATIO,Aspect Ratio,Ratio de Aspecto,Proporção
+KEY_STRETCH,Stretch to Fit,Estirar Pantalla,Esticar
+KEY_ULTRAWIDE,Ultrawide (BUGGY),Ancho (BUGGEADO),Ultralargo (BUGGY)
+KEY_LANG,Language,Lenguaje,Linguagem
+KEY_ENG,English,Ingles,Inglês
+KEY_ESP,Spanish,Español,Espanhol
+KEY_N,Night,Noche,Noite
+KEY_CUSTOMIZE,Customize Night,Personalizar Noche,Personalizar Noite
+KEY_AILEVL,A.I. Level,Nivel I.A.,Nivel I.A.
+KEY_DIFFICULTYMEASUREMENT,(0-2)easy  (3-6)med  (7-12)hard (13-20)extreme,(0-2)facil  (3-6)med.  (7-12)dif. (13-20)extremo,(0-2)facil  (3-6)med.  (7-12)dif. (13-20)extremo
+KEY_GAMEOVER,Game Over,Fin del Juego,Fim do Jogo
+KEY_R,READY,LISTO,APTO
+KEY_PTG,Portuguese,Portugues,Portugues

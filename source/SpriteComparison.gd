@@ -15,7 +15,7 @@ func _on_button_pressed() -> void:
 func _input(event: InputEvent) -> void:
 	if Input.is_action_just_pressed("closeRDoor"):
 		_on_button_pressed()
-	if Input.is_action_just_pressed("Escape"):
+	if Input.is_action_just_pressed("ShowDebug"):
 		_on_button_2_pressed()
 
 

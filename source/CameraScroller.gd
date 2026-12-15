@@ -1,5 +1,6 @@
 extends Camera2D
- 
+# script by speedtv
+# hopefully we do one by ourselves one day if chemical isn't a fucking retard
 var screenWidth = ProjectSettings.get_setting("display/window/size/viewport_width")
  
 @export var scrollArea : int

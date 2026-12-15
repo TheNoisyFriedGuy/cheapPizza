@@ -126,8 +126,23 @@ sprite_frames = SubResource("SpriteFrames_lqxea")
 autoplay = "default"
 frame_progress = 0.534845
 
+[node name="Static2" type="AnimatedSprite2D" parent="Static" unique_id=1043722014]
+position = Vector2(-1280, 0)
+sprite_frames = SubResource("SpriteFrames_lqxea")
+autoplay = "default"
+frame_progress = 0.534845
+flip_h = true
+
+[node name="Static3" type="AnimatedSprite2D" parent="Static" unique_id=798039509]
+position = Vector2(1280, 0)
+sprite_frames = SubResource("SpriteFrames_lqxea")
+autoplay = "default"
+frame_progress = 0.534845
+flip_h = true
+
 [node name="Flash" type="AnimatedSprite2D" parent="." unique_id=143907792]
 position = Vector2(640, 360)
+scale = Vector2(3, 1)
 sprite_frames = SubResource("SpriteFrames_gnmjs")
 autoplay = "default"
 
@@ -145,5 +160,8 @@ libraries/ = SubResource("AnimationLibrary_a11pn")
 autoplay = &"new_animation"
 
 [node name="DebugInfo" parent="." unique_id=593793230 instance=ExtResource("16_xvi8f")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=765003374]
+position = Vector2(640, 360)
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -1,6 +1,7 @@
 extends Node2D
 
 func _ready() -> void:
+	Save.load_game()
 	HandleGreenText()
 	HandleUnlocksButtons()
 
@@ -19,6 +20,45 @@ func HandleGreenText():
 		$PerspectiveText.modulate = Color(0,255,0)
 	else:
 		$PerspectiveText.modulate = Color(255, 255, 255)
+	if Config.AspectRatio == 0:
+		$WideAspectText.modulate = Color(0, 255, 0)
+		$StretchText.modulate = Color(255, 255, 255)
+		$UltrawideText.modulate = Color(255, 255, 255)
+	elif Config.AspectRatio == 1:
+		$WideAspectText.modulate = Color(255, 255, 255)
+		$StretchText.modulate = Color(0, 255, 0)
+		$UltrawideText.modulate = Color(255, 255, 255)
+	elif Config.AspectRatio == 2:
+		$WideAspectText.modulate = Color(255, 255, 255)
+		$StretchText.modulate = Color(255, 255, 255)
+		$UltrawideText.modulate = Color(0, 255, 0)
+	if Config.Language == 0:
+		$EnglishText.modulate = Color(0, 255, 0)
+		$SpanishText.modulate = Color(255, 255, 255)
+		$PortugueseText.modulate = Color(255, 255, 255)
+		$ESPWarning.hide()
+	elif Config.Language == 1:
+		$EnglishText.modulate = Color(255, 255, 255)
+		$SpanishText.modulate = Color(0, 255, 0)
+		$PortugueseText.modulate = Color(255, 255, 255)
+		$ESPWarning.show()
+	elif Config.Language == 2:
+		$EnglishText.modulate = Color(255, 255, 255)
+		$SpanishText.modulate = Color(255, 255, 255)
+		$PortugueseText.modulate = Color(0, 255, 0)
+		$ESPWarning.hide()
+	if Config.WindowMode == 0:
+		$FullscreenText.modulate = Color(255, 255, 255)
+		$WindowedText.modulate = Color(0, 255, 0)
+		$BorderlessText.modulate = Color(255, 255, 255)
+	elif Config.WindowMode == 1:
+		$FullscreenText.modulate = Color(0, 255, 0)
+		$WindowedText.modulate = Color(255, 255, 255)
+		$BorderlessText.modulate = Color(255, 255, 255)
+	elif Config.WindowMode == 2:
+		$FullscreenText.modulate = Color(255, 255, 255)
+		$WindowedText.modulate = Color(255, 255, 255)
+		$BorderlessText.modulate = Color(0, 255, 0)
 
 func _on_fullscreen_mouse_entered() -> void:
 	$Arrow.position.y = 272
@@ -160,15 +200,25 @@ func _on_chronometer_toggle_pressed() -> void:
 
 func _on_fullscreen_pressed() -> void:
 	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
+	Config.WindowMode = 1
+	$SetOption.play()
+	HandleGreenText()
 
 
 func _on_windowed_pressed() -> void:
 	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+	DisplayServer.window_set_flag(DisplayServer.WINDOW_FLAG_BORDERLESS, false)
+	Config.WindowMode = 0
+	$SetOption.play()
+	HandleGreenText()
 
 
 func _on_borderless_pressed() -> void:
 	DisplayServer.window_set_flag(DisplayServer.WINDOW_FLAG_BORDERLESS, true)
 	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+	Config.WindowMode = 2
+	$SetOption.play()
+	HandleGreenText()
 
 
 func _on_perspective_toggle_mouse_entered() -> void:
@@ -253,3 +303,117 @@ func _on_toggle_cheats_pressed() -> void:
 	else:
 		Config.Cheats = false
 		HandleUnlocksButtons()
+
+
+func _on_og_aspect_pressed() -> void:
+	get_window().content_scale_aspect = Window.CONTENT_SCALE_ASPECT_KEEP
+	$SetOption.play()
+	Config.AspectRatio = 0
+	HandleGreenText()
+
+
+func _on_stretch_aspect_pressed() -> void:
+	get_window().content_scale_aspect = Window.CONTENT_SCALE_ASPECT_IGNORE
+	$SetOption.play()
+	Config.AspectRatio = 1
+	HandleGreenText()
+
+
+func _on_ultrawide_aspect_pressed() -> void:
+	get_window().content_scale_aspect = Window.CONTENT_SCALE_ASPECT_KEEP_HEIGHT
+	$SetOption.play()
+	Config.AspectRatio = 2
+	HandleGreenText()
+
+
+func _on_english_lang_mouse_entered() -> void:
+	$Arrow.position.y = 508
+	$Arrow.position.x = 416
+	$Bleep.play()
+
+
+func _on_english_lang_mouse_exited() -> void:
+	$Arrow.position.y = -48
+	$Arrow.position.x = -48
+
+
+func _on_leng_español_mouse_entered() -> void:
+	$Arrow.position.y = 557
+	$Arrow.position.x = 416
+	$Bleep.play()
+
+
+func _on_leng_español_mouse_exited() -> void:
+	$Arrow.position.y = -48
+	$Arrow.position.x = -48
+
+
+func _on_leng_español_pressed() -> void:
+	TranslationServer.set_locale("es")
+	$SetOption.play()
+	Config.Language = 1
+	HandleGreenText()
+
+
+func _on_og_aspect_mouse_entered() -> void:
+	$Arrow.position.y = 443
+	$Arrow.position.x = 744
+	$Bleep.play()
+
+func _on_og_aspect_mouse_exited() -> void:
+	$Arrow.position.y = -48
+	$Arrow.position.x = -48
+
+
+func _on_stretch_aspect_mouse_entered() -> void:
+	$Arrow.position.y = 492
+	$Arrow.position.x = 744
+	$Bleep.play()
+
+
+func _on_stretch_aspect_mouse_exited() -> void:
+	$Arrow.position.y = -48
+	$Arrow.position.x = -48
+
+
+func _on_ultrawide_aspect_mouse_entered() -> void:
+	$Arrow.position.y = 541
+	$Arrow.position.x = 744
+	$Bleep.play()
+
+
+func _on_ultrawide_aspect_mouse_exited() -> void:
+	$Arrow.position.y = -48
+	$Arrow.position.x = -48
+
+
+func _on_english_lang_pressed() -> void:
+	TranslationServer.set_locale("en")
+	Config.Language = 0
+	$SetOption.play()
+	HandleGreenText()
+
+
+func _on_unlock_everything_pressed() -> void:
+	Global.Night = 5
+	Global.BeatNight5 = true
+	Global.BeatNight6 = true
+	Global.BeatNight7 = true
+
+
+func _on_ling_portuguese_mouse_entered() -> void:
+	$Arrow.position.y = 615
+	$Arrow.position.x = 416
+	$Bleep.play()
+
+
+func _on_ling_portuguese_mouse_exited() -> void:
+	$Arrow.position.y = -48
+	$Arrow.position.x = -48
+
+
+func _on_ling_portuguese_pressed() -> void:
+	TranslationServer.set_locale("pt_BR")
+	Config.Language = 2
+	$SetOption.play()
+	HandleGreenText()

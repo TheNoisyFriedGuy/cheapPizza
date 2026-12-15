@@ -20,6 +20,7 @@ var BeatNight6: bool = false
 var BeatNight7: bool = false
 var isOnNight6: bool = false
 var isOnNight7: bool = false
+var canUseFakeMouse: bool = false
 #endregion Gameplay Variables
 
 #region Bonnie Variables
@@ -73,3 +74,5 @@ func ResetAnimatronics():
 func _input(event: InputEvent) -> void:
 	if Input.is_action_just_pressed("PauseGame"):
 		OS.alert("Application Paused", "Paused")
+	if Input.is_action_just_pressed("Escape"):
+		get_tree().quit()

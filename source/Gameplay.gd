@@ -16,11 +16,11 @@ func _ready() -> void:
 	Global.power = 99
 	Global.CurrentCamera = 1
 	if Global.isOnNight6:
-		$HUD/Night.text = "Night 6"
+		$HUD/Night.text = "6"
 	elif Global.isOnNight7:
-		$HUD/Night.text = "Night 7"
+		$HUD/Night.text = "7"
 	else:
-		$HUD/Night.text = "Night " + str(Global.Night)
+		$HUD/Night.text = str(Global.Night)
 	if Config.isPerspectiveOn:
 		$Perspective.show()
 	else:
@@ -31,6 +31,8 @@ func _ready() -> void:
 		$Timers/GeneralHours.wait_time = 89.0
 	HandlePhoneGuy()
 	HandlePlushies()
+	if Config.AspectRatio == 2:
+		get_window().content_scale_aspect = Window.CONTENT_SCALE_ASPECT_KEEP
 
 func HandlePlushies():
 	if Config.FreddyPlush:
@@ -51,8 +53,8 @@ func _process(delta: float) -> void:
 		_on_left_light_pressed()
 	if Input.is_action_just_pressed("toggleRLight"):
 		_on_right_light_pressed()
-	if Input.is_action_just_pressed("Num7"):
-		FreddyJumpscare()
+	if Input.is_action_just_pressed("camToggle"):
+		_on_camera_toggle_pressed()
 	if Input.is_action_just_pressed("SkipNight"):
 		KillTheEntireGame()
 	$HUD/Hour.text = str(Global.NightHour)
@@ -158,7 +160,7 @@ func HandleUsageSprites():
 		elif Global.usage == 3: NewTarget = 3.33
 		elif Global.usage == 4: NewTarget = 2.5
 		elif Global.usage >= 5: NewTarget = 2.0
-		PowerTime = (PowerTime / NewTarget) * NewTarget
+		PowerTime = (PowerTime / NewTarget) * NewTarget # ARRAYS EXIST YOU DIPSHIT
 		PreviousUsage = Global.usage
 	if Global.usage == 1:
 		$HUD/UsageSprite.play("1")
@@ -243,6 +245,8 @@ func _on_camera_enter_timeout() -> void:
 
 func _on_camera_toggle_pressed() -> void:
 	if not Global.isCameraOn:
+		$OfficeFan.hide()
+		$OfficeFanRemaster.hide()
 		$HUD/CameraEnter.start()
 		$Audio/EnterCamera.play()
 		$HUD/MonitorAnimation.play("default")
@@ -265,6 +269,9 @@ func _on_camera_toggle_pressed() -> void:
 			$HUD/CameraEnter.stop()
 			Global.isCameraOn = false
 		else:
+			$OfficeFan.show()
+			if Config.RemasterSprites == true:
+				$OfficeFanRemaster.show()
 			$HUD/CameraHandler.hide()
 			$Audio/OfficeFan.volume_db = -8.0
 			$Audio/CloseCamera.play()
@@ -275,9 +282,15 @@ func _on_camera_toggle_pressed() -> void:
 
 func BonnieJumpscare():
 	$OfficeFan.hide()
-	$Doors.hide()
-	$DoorButtons.hide()
-	$OfficeSprites.play("BonnieJumpscare")
+	$OfficeFanRemaster.hide()
+	$OfficeSprites.stop()
+	$OfficeSprites.frame = 0
+	if Config.RemasterSprites == true:
+		$Jumpscares.show()
+		$Jumpscares.play("BonnieJumpscareRemaster")
+	else:
+		$Jumpscares.show()
+		$Jumpscares.play("BonnieJumpscare")
 	$Audio/Jumpscare.play()
 	$Timers/JumpscareTimer.start()
 	$PlushSprites/FreddyPlushie.hide()
@@ -287,9 +300,9 @@ func BonnieJumpscare():
 
 func ChicaJumpscare():
 	$OfficeFan.hide()
-	$Doors.hide()
-	$DoorButtons.hide()
-	$OfficeSprites.play("ChicaJumpscare")
+	$OfficeFanRemaster.hide()
+	$Jumpscares.show()
+	$Jumpscares.play("ChicaJumpscare")
 	$Audio/Jumpscare.play()
 	$Timers/JumpscareTimer.start()
 	$PlushSprites/FreddyPlushie.hide()
@@ -298,10 +311,16 @@ func ChicaJumpscare():
 	$PlushSprites/FoxyPlushie.hide()
 
 func FreddyJumpscare() -> void:
+	if Global.isCameraOn:
+		_on_camera_toggle_pressed()
 	$OfficeFan.hide()
-	$Doors.hide()
-	$DoorButtons.hide()
-	$OfficeSprites.play("FreddyJumpscare")
+	$OfficeFanRemaster.hide()
+	if Config.RemasterSprites == true:
+		$Jumpscares.show()
+		$Jumpscares.play("FreddyJumpscareRemaster")
+	else:
+		$Jumpscares.show()
+		$Jumpscares.play("FreddyJumpscare")
 	$Audio/Jumpscare.play()
 	$Timers/JumpscareTimer.start()
 	$PlushSprites/FreddyPlushie.hide()
@@ -315,9 +334,9 @@ func FoxyJumpscare():
 	if Config.RemasterSprites:
 		$FoxyJumpscareRemaster.show()
 		$FoxyJumpscareRemaster.play("default")
-	$Doors.hide()
-	$DoorButtons.hide()
-	$OfficeSprites.play("FoxyJumpscare")
+	else:
+		$Jumpscares.show()
+		$Jumpscares.play("FoxyJumpscare")
 	$Audio/Jumpscare.play()
 	$Timers/JumpscareTimer.start()
 
@@ -334,7 +353,7 @@ func HandleDynamicAIValues():
 	if Global.NightHour == 4:
 		Global.BonnieAILevel += 1
 		Global.ChicaAILevel += 1
-		Global.FoxyAILevel += 1
+		Global.FoxyAILevel += 1 # A veces siento ganas de matar a golpes al que hizo esto
 
 func _on_twelve_to_one_timeout() -> void:
 	Global.NightHour = 1
@@ -431,9 +450,10 @@ func KillTheEntireGame():
 		Global.BeatNight5 = true
 	elif Global.Night < 5 and not Global.isOnNight6 and not Global.isOnNight7:
 		Global.Night += 1
-	$"Audio/6AMChildren".play()
+	$"Audio/6AMChildren".play() # I swear to god i'll fucking murder you in your sleep
 	Save.save_game()
 
+#TODO: fix whatever the fuck this is i hate it
 func EndGameplay() -> void:
 	if Global.isOnNight7 == true:
 		get_tree().change_scene_to_file("res://scenes/Ending3.tscn")
@@ -442,4 +462,4 @@ func EndGameplay() -> void:
 	elif Global.BeatNight5 == true:
 		get_tree().change_scene_to_file("res://scenes/Ending1.tscn")
 	else:
-		get_tree().change_scene_to_file("res://scenes/NightTransition.tscn")
+		get_tree().change_scene_to_file("res://scenes/NightTransition.tscn") # waltuh te voy a meter la verga por el hocico

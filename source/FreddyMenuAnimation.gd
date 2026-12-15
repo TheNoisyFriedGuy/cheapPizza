@@ -27,3 +27,5 @@ func _on_twitch_time_timeout() -> void:
 func _on_fade_timeout() -> void:
 	modulate.a = randf_range(0.3, 1.0)
 	$"../Static".modulate.a = randf_range(0.4, 0.7)
+	$"../Static2".modulate.a = $"../Static".modulate.a
+	$"../Static3".modulate.a = $"../Static".modulate.a

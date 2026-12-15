@@ -1,6 +1,5 @@
 extends Node2D
 
-
 func _on_timer_timeout() -> void:
 	Global.RareScreen = randi_range(1, 10000)
 	if Global.RareScreen <= 10000:

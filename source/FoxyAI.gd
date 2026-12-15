@@ -82,8 +82,8 @@ func DrainPower() -> void:
 		PowerLoss = 7
 	else:
 		PowerLoss = 10
-	Global.power -= PowerLoss
-	$DoorHit.play()
+	Global.power -= PowerLoss # no es tan malo a diferencia de CIERTA otra persona que no usa arrays
+	$DoorHit.play() # chupame los huevos
 
 func ResetFoxyToCove() -> void:
 	IsFoxyRunning = false

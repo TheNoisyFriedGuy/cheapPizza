@@ -113,7 +113,7 @@ offset_right = 838.0
 offset_bottom = 657.0
 text = "Use your mouse or WASD to move.
 Click \"Switch\" or press E to change sprites.
-Click Exit to, well, exit, or ESC"
+Click Exit to, well, exit, or F2"
 label_settings = SubResource("LabelSettings_y0iu7")
 
 [node name="Label3" type="Label" parent="Camera2D" unique_id=1701345022]

@@ -4,6 +4,11 @@
 [ext_resource type="Texture2D" uid="uid://b5w3tch56sysn" path="res://sprites/358.png" id="1_6bcno"]
 [ext_resource type="Texture2D" uid="uid://b41odq10negwa" path="res://sprites/471.png" id="2_qae0b"]
 [ext_resource type="PackedScene" uid="uid://liesfreuusc8" path="res://debug/DebugInfo.tscn" id="3_vuicl"]
+[ext_resource type="FontFile" uid="uid://o2l0cfc3aihi" path="res://LucidaSans.ttf" id="5_gijjb"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_88ekj"]
+font = ExtResource("5_gijjb")
+font_size = 39
 
 [node name="GameOver" type="Node2D" unique_id=1201615507]
 script = ExtResource("1_4noiy")
@@ -13,6 +18,7 @@ position = Vector2(640, 360)
 texture = ExtResource("1_6bcno")
 
 [node name="471" type="Sprite2D" parent="." unique_id=856690155]
+visible = false
 position = Vector2(1150, 674)
 texture = ExtResource("2_qae0b")
 
@@ -22,5 +28,28 @@ texture = ExtResource("2_qae0b")
 wait_time = 10.0
 one_shot = true
 autostart = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1644917671]
+position = Vector2(640, 360)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2124535868]
+offset_left = -1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=128112956]
+offset_left = 1280.0
+offset_right = 2560.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
+[node name="Text" type="Label" parent="." unique_id=1673498083]
+offset_left = 896.0
+offset_top = 650.0
+offset_right = 1254.0
+offset_bottom = 697.0
+text = "KEY_GAMEOVER"
+label_settings = SubResource("LabelSettings_88ekj")
+horizontal_alignment = 2
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -51,7 +51,8 @@ func handle_camera_sprites() -> void:
 	elif current_cam == 8 and Global.FoxyState == 3:
 		sprite_name = "LHallFoxy"
 	elif current_cam == 7:
-		sprite_name = "Kitchen"
+		sprite_name = "Kitchen" # Dude
+		$CameraDisabledText.show()
 	else:
 		if Global.ChicaLocation == current_cam:
 			sprite_name = sprite_name + "Chica"
@@ -65,7 +66,6 @@ func handle_camera_sprites() -> void:
 		elif current_cam == 8 and Global.hasBonniePassedLHall == true:
 			$CameraSprites.play("LHallFlickering")
 			return
-
 	$CameraSprites.play(sprite_name)
 
 func change_camera(camera_id: int) -> void:
@@ -84,6 +84,10 @@ func handle_camera_text() -> void:
 	var current_cam: int = Global.CurrentCamera
 	if CAMERA_DATA.has(current_cam):
 		$CurrentCameraText.text = CAMERA_DATA[current_cam][1]
+	if current_cam == 7:
+		$CameraDisabledText.show()
+	else:
+		$CameraDisabledText.hide()
 
 func handle_camera_button_sprites() -> void:
 	var current_cam: int = Global.CurrentCamera
@@ -95,6 +99,7 @@ func handle_camera_button_sprites() -> void:
 		else:
 			button_node.play("notselected")
 
+#FIXED: updated and remade whatever the fuck was that old changing camera logic
 func _on_stage_pressed() -> void: change_camera(1)
 func _on_dining_pressed() -> void: change_camera(2)
 func _on_backstage_pressed() -> void: change_camera(3)

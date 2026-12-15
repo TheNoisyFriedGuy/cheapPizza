@@ -40,7 +40,7 @@
 [ext_resource type="Texture2D" uid="uid://duxw5agg8ig8j" path="res://sprites/536.png" id="37_v7l4u"]
 [ext_resource type="Texture2D" uid="uid://xbrwp1l4xom0" path="res://sprites/542.png" id="38_8ak76"]
 [ext_resource type="Texture2D" uid="uid://cm10c1iadr4ta" path="res://sprites/541.png" id="39_g37tv"]
-[ext_resource type="Texture2D" uid="uid://c2qpb1vcidajs" path="res://sprites/530.png" id="40_g37tv"]
+[ext_resource type="FontFile" uid="uid://o2l0cfc3aihi" path="res://LucidaSans.ttf" id="41_v7l4u"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_aq3rn"]
 animations = [{
@@ -57,7 +57,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("5_jr06i")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Main",
 "speed": 5.0
 }]
@@ -92,7 +92,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("10_g70sg")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 60.0
 }]
@@ -121,7 +121,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("18_kjht6")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -290,13 +290,19 @@ font_size = 33
 font = ExtResource("13_pkksy")
 font_size = 64
 
+[sub_resource type="LabelSettings" id="LabelSettings_pwc3o"]
+font = ExtResource("41_v7l4u")
+font_size = 54
+
 [node name="MainGameMenu" type="Node2D" unique_id=627904759]
 script = ExtResource("1_dktgi")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2030657733]
-offset_right = 1280.0
+offset_left = -1280.0
+offset_right = 2560.0
 offset_bottom = 720.0
 color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="FreddyMenu" type="AnimatedSprite2D" parent="." unique_id=522430226]
 position = Vector2(640, 360)
@@ -326,12 +332,35 @@ frame_progress = 0.083966754
 
 [node name="ScrollingStatic" type="Sprite2D" parent="Static" unique_id=900093901]
 position = Vector2(0, -376)
+scale = Vector2(2.8915663, 1)
 texture = ExtResource("19_jr06i")
 
 [node name="StaticLayer2" type="AnimatedSprite2D" parent="Static" unique_id=1357489010]
+position = Vector2(6.1035156e-05, 0)
+scale = Vector2(3, 1)
 sprite_frames = SubResource("SpriteFrames_e6t28")
 autoplay = "default"
 frame_progress = 0.7703704
+
+[node name="Static2" type="AnimatedSprite2D" parent="." unique_id=832739653]
+modulate = Color(1, 1, 1, 0.5137255)
+material = SubResource("ShaderMaterial_8iem5")
+position = Vector2(-640, 360)
+sprite_frames = SubResource("SpriteFrames_r5bdq")
+autoplay = "default"
+frame = 7
+frame_progress = 0.083966754
+flip_h = true
+
+[node name="Static3" type="AnimatedSprite2D" parent="." unique_id=1724450705]
+modulate = Color(1, 1, 1, 0.5137255)
+material = SubResource("ShaderMaterial_8iem5")
+position = Vector2(1920, 360)
+sprite_frames = SubResource("SpriteFrames_r5bdq")
+autoplay = "default"
+frame = 7
+frame_progress = 0.083966754
+flip_h = true
 
 [node name="Menu" type="Sprite2D" parent="." unique_id=2080132811]
 visible = false
@@ -350,6 +379,7 @@ offset_right = 382.0
 offset_bottom = 450.0
 text = "KEY_NEWGAME"
 label_settings = SubResource("LabelSettings_xrm6n")
+metadata/_edit_use_anchors_ = true
 
 [node name="tx_continue" type="Label" parent="." unique_id=788194118]
 offset_left = 171.0
@@ -358,6 +388,7 @@ offset_right = 382.0
 offset_bottom = 521.0
 text = "KEY_CONTINUE"
 label_settings = SubResource("LabelSettings_xrm6n")
+metadata/_edit_use_anchors_ = true
 
 [node name="tx_sixthnight" type="Label" parent="." unique_id=61685974]
 visible = false
@@ -403,6 +434,7 @@ offset_bottom = 623.0
 text = "KEY_CREDITBUTTON"
 label_settings = SubResource("LabelSettings_xrm6n")
 horizontal_alignment = 2
+metadata/_edit_use_anchors_ = true
 
 [node name="tx_settings" type="Label" parent="." unique_id=1451511248]
 offset_left = 1056.0
@@ -411,6 +443,7 @@ offset_right = 1267.0
 offset_bottom = 665.0
 text = "KEY_SETTINGS"
 label_settings = SubResource("LabelSettings_xrm6n")
+metadata/_edit_use_anchors_ = true
 
 [node name="tx_copyright" type="Label" parent="." unique_id=760259424]
 offset_left = 982.0
@@ -419,6 +452,7 @@ offset_right = 1273.0
 offset_bottom = 689.0
 text = "©2014-2026 Scott Cawthon"
 label_settings = SubResource("LabelSettings_yti7a")
+metadata/_edit_use_anchors_ = true
 
 [node name="tx_copyright3" type="Label" parent="." unique_id=1434986858]
 visible = false
@@ -437,6 +471,7 @@ offset_bottom = 711.0
 text = "Reimplementation by ChemicalMoron"
 label_settings = SubResource("LabelSettings_yti7a")
 horizontal_alignment = 2
+metadata/_edit_use_anchors_ = true
 
 [node name="tx_ver" type="Label" parent="." unique_id=313650186]
 offset_left = 26.0
@@ -445,6 +480,7 @@ offset_right = 256.0
 offset_bottom = 710.0
 text = "v 1.132"
 label_settings = SubResource("LabelSettings_8bp78")
+metadata/_edit_use_anchors_ = true
 
 [node name="tx_night" type="Label" parent="." unique_id=154103184]
 visible = false
@@ -452,7 +488,7 @@ offset_left = 174.0
 offset_top = 515.0
 offset_right = 244.0
 offset_bottom = 542.0
-text = "Night"
+text = "KEY_N"
 label_settings = SubResource("LabelSettings_wue80")
 
 [node name="tx_nightdisplay" type="Label" parent="tx_night" unique_id=442539240]
@@ -479,6 +515,7 @@ offset_left = 172.0
 offset_top = 403.0
 offset_right = 377.0
 offset_bottom = 439.0
+metadata/_edit_use_anchors_ = true
 
 [node name="bt_continue" type="Button" parent="." unique_id=408647862]
 modulate = Color(1, 1, 1, 0)
@@ -486,6 +523,7 @@ offset_left = 172.0
 offset_top = 474.0
 offset_right = 377.0
 offset_bottom = 510.0
+metadata/_edit_use_anchors_ = true
 
 [node name="bt_sixthnight" type="Button" parent="." unique_id=6915815]
 visible = false
@@ -509,6 +547,7 @@ offset_left = 1065.0
 offset_top = 576.0
 offset_right = 1271.0
 offset_bottom = 616.0
+metadata/_edit_use_anchors_ = true
 
 [node name="bt_settings" type="Button" parent="." unique_id=911082004]
 modulate = Color(1, 1, 1, 0)
@@ -516,16 +555,18 @@ offset_left = 1056.0
 offset_top = 616.0
 offset_right = 1264.0
 offset_bottom = 664.0
+metadata/_edit_use_anchors_ = true
 
 [node name="ARROWPOSITIONS" type="Label" parent="." unique_id=1698157932]
-offset_left = -363.0
-offset_top = 216.0
-offset_right = -138.0
-offset_bottom = 239.0
+offset_left = -290.0
+offset_top = -179.0
+offset_right = -65.0
+offset_bottom = -78.0
 text = "ARROW POSITION REMINDER
 1: 398 Y
 2: 470 Y
 OUT: -58 Y"
+metadata/_edit_use_anchors_ = true
 
 [node name="mus_menu" type="AudioStreamPlayer" parent="." unique_id=1259226305]
 stream = ExtResource("15_6kauu")
@@ -572,6 +613,17 @@ script = ExtResource("33_v7l4u")
 
 [node name="ColorRect" type="ColorRect" parent="CustomNight" unique_id=1956853202]
 offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="CustomNight" unique_id=798478482]
+offset_left = -1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="CustomNight" unique_id=360615978]
+offset_left = 1280.0
+offset_right = 2560.0
 offset_bottom = 720.0
 color = Color(0, 0, 0, 1)
 
@@ -634,7 +686,7 @@ offset_left = 115.0
 offset_top = 422.0
 offset_right = 318.0
 offset_bottom = 460.0
-text = "A.I. Level"
+text = "KEY_AILEVL"
 label_settings = SubResource("LabelSettings_n88vr")
 
 [node name="BonnieAILevelText" type="Label" parent="CustomNight" unique_id=1386144753]
@@ -642,7 +694,7 @@ offset_left = 399.0
 offset_top = 422.0
 offset_right = 602.0
 offset_bottom = 460.0
-text = "A.I. Level"
+text = "KEY_AILEVL"
 label_settings = SubResource("LabelSettings_n88vr")
 
 [node name="ChicaAILevelText" type="Label" parent="CustomNight" unique_id=1463023884]
@@ -650,7 +702,7 @@ offset_left = 681.0
 offset_top = 422.0
 offset_right = 884.0
 offset_bottom = 460.0
-text = "A.I. Level"
+text = "KEY_AILEVL"
 label_settings = SubResource("LabelSettings_n88vr")
 
 [node name="FoxyAILevelText" type="Label" parent="CustomNight" unique_id=968699157]
@@ -658,23 +710,23 @@ offset_left = 957.0
 offset_top = 422.0
 offset_right = 1160.0
 offset_bottom = 460.0
-text = "A.I. Level"
+text = "KEY_AILEVL"
 label_settings = SubResource("LabelSettings_n88vr")
 
 [node name="CustomizeText" type="Label" parent="CustomNight" unique_id=1398476031]
-offset_left = 448.0
 offset_top = 37.0
-offset_right = 836.0
+offset_right = 1280.0
 offset_bottom = 85.0
-text = "Customize Night"
+text = "KEY_CUSTOMIZE"
 label_settings = SubResource("LabelSettings_o5551")
+horizontal_alignment = 1
 
 [node name="DifficultyText" type="Label" parent="CustomNight" unique_id=686000061]
 offset_left = 109.0
 offset_top = 652.0
 offset_right = 943.0
 offset_bottom = 690.0
-text = "(0-2)easy  (3-6)med  (7-12)hard (13-20)extreme"
+text = "KEY_DIFFICULTYMEASUREMENT"
 label_settings = SubResource("LabelSettings_hlv8r")
 
 [node name="FreddyAI" type="Label" parent="CustomNight" unique_id=363199172]
@@ -811,9 +863,22 @@ offset_top = 470.0
 offset_right = 998.0
 offset_bottom = 522.0
 
-[node name="ReadySprite" type="Sprite2D" parent="CustomNight" unique_id=2131532308]
-position = Vector2(1142, 657)
-texture = ExtResource("40_g37tv")
+[node name="ButtonBase" type="ColorRect" parent="CustomNight" unique_id=789021506]
+offset_left = 1049.0
+offset_top = 628.0
+offset_right = 1235.0
+offset_bottom = 686.0
+color = Color(0.3254902, 0.3254902, 0.3254902, 1)
+
+[node name="Label" type="Label" parent="CustomNight/ButtonBase" unique_id=88468957]
+layout_mode = 0
+offset_left = 2.0
+offset_top = -4.0
+offset_right = 188.0
+offset_bottom = 61.0
+text = "KEY_R"
+label_settings = SubResource("LabelSettings_pwc3o")
+horizontal_alignment = 1
 
 [node name="StartCustomNight" type="Button" parent="CustomNight" unique_id=776546005]
 modulate = Color(1, 1, 1, 0)
@@ -821,6 +886,17 @@ offset_left = 1048.0
 offset_top = 628.0
 offset_right = 1235.0
 offset_bottom = 686.0
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1927251259]
+position = Vector2(640, 360)
+
+[node name="Label" type="Label" parent="." unique_id=619736756]
+offset_left = 135.96979
+offset_top = -149.57594
+offset_right = 175.96979
+offset_bottom = -126.57594
+text = "buenos dias alv"
+metadata/_edit_use_anchors_ = true
 
 [connection signal="timeout" from="FreddyMenu/TwitchRest" to="FreddyMenu" method="_on_twitch_rest_timeout"]
 [connection signal="timeout" from="FreddyMenu/TwitchTime" to="FreddyMenu" method="_on_twitch_time_timeout"]

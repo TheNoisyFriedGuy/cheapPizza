@@ -2,7 +2,7 @@ extends Node2D
 var isDebugShown: bool = false
 
 func _process(delta: float) -> void:
-	var fps = Performance.get_monitor(Performance.TIME_FPS)
+	var fps = Performance.get_monitor(Performance.TIME_FPS) #TODO: CAN ANY FUCKING RETARD FIX THIS MESS
 	$DebugMenu/BonnieAIDebug.text = str(Global.BonnieAILevel)
 	$DebugMenu/CanBonnieJumpscare.text = str(Global.BonnieCanJumpscare)
 	$DebugMenu/DynamicAudioVolume.text = str(Global.DynamicAudioDisplayText) + "db"
@@ -15,7 +15,7 @@ func _process(delta: float) -> void:
 	$DebugMenu/CanFreddyJumpscare.text = str(Global.FreddyCanJumpscare)
 	$DebugMenu/FoxyAIDebug.text = str(Global.FoxyAILevel)
 	$DebugMenu/FoxyStateDebug.text = str(Global.FoxyState)
-	$DebugMenu/FPSInfo.text = "FPS: %.8f" % fps
+	$DebugMenu/FPSInfo.text = "FPS: %.8f" % fps # i'm going to touch you
 	if Input.is_action_just_pressed("ShowDebug"):
 		if not isDebugShown:
 			$DebugMenu.show()

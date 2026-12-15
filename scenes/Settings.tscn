@@ -128,6 +128,41 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_a1e7k"]
+shader = ExtResource("6_fvh5a")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_apkbw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_4a8s2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_f5jab")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5aam8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_08885")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7shpc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pk14i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_v0q23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_nvm6s")
+}],
+"loop": true,
+"name": &"default",
+"speed": 60.0
+}]
+
 [sub_resource type="LabelSettings" id="LabelSettings_wpx5s"]
 font = ExtResource("22_xdk28")
 font_size = 48
@@ -143,6 +178,20 @@ font_size = 48
 [sub_resource type="LabelSettings" id="LabelSettings_lsq1j"]
 font = ExtResource("22_xdk28")
 font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_164u3"]
+font = ExtResource("22_xdk28")
+
+[sub_resource type="LabelSettings" id="LabelSettings_a1e7k"]
+font = ExtResource("22_xdk28")
+font_size = 32
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_7sgu4"]
+font = ExtResource("22_xdk28")
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_5aam8"]
 font = ExtResource("22_xdk28")
@@ -295,7 +344,8 @@ animations = [{
 script = ExtResource("1_wpx5s")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2062100508]
-offset_right = 1280.0
+offset_left = -1280.0
+offset_right = 2560.0
 offset_bottom = 720.0
 color = Color(0, 0, 0, 1)
 
@@ -324,8 +374,25 @@ sprite_frames = SubResource("SpriteFrames_a1e7k")
 autoplay = "default"
 
 [node name="StaticLayer2" type="AnimatedSprite2D" parent="Static" unique_id=392824257]
+scale = Vector2(3, 1)
 sprite_frames = SubResource("SpriteFrames_7sgu4")
 autoplay = "default"
+
+[node name="Static2" type="AnimatedSprite2D" parent="." unique_id=1303266997]
+modulate = Color(1, 1, 1, 0.5137255)
+material = SubResource("ShaderMaterial_a1e7k")
+position = Vector2(-640, 360)
+sprite_frames = SubResource("SpriteFrames_apkbw")
+autoplay = "default"
+flip_h = true
+
+[node name="Static3" type="AnimatedSprite2D" parent="." unique_id=1237338369]
+modulate = Color(1, 1, 1, 0.5137255)
+material = SubResource("ShaderMaterial_a1e7k")
+position = Vector2(1920, 360)
+sprite_frames = SubResource("SpriteFrames_apkbw")
+autoplay = "default"
+flip_h = true
 
 [node name="SettingsText" type="Label" parent="." unique_id=150164478]
 offset_left = 64.0
@@ -341,6 +408,70 @@ offset_top = 192.0
 offset_right = 275.0
 offset_bottom = 241.0
 text = "KEY_WINDOWSET"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="AspectText" type="Label" parent="." unique_id=1331240951]
+offset_left = 812.0
+offset_top = 394.0
+offset_right = 1155.0
+offset_bottom = 443.0
+text = "KEY_ASPECTRATIO"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="LanguageText" type="Label" parent="." unique_id=140987458]
+offset_left = 448.0
+offset_top = 448.0
+offset_right = 659.0
+offset_bottom = 497.0
+text = "KEY_LANG"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="EnglishText" type="Label" parent="." unique_id=443116580]
+offset_left = 480.0
+offset_top = 508.0
+offset_right = 691.0
+offset_bottom = 557.0
+text = "KEY_ENG"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="SpanishText" type="Label" parent="." unique_id=2048312196]
+offset_left = 480.0
+offset_top = 561.0
+offset_right = 691.0
+offset_bottom = 610.0
+text = "KEY_ESP"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="PortugueseText" type="Label" parent="." unique_id=1942769180]
+offset_left = 480.0
+offset_top = 616.0
+offset_right = 691.0
+offset_bottom = 665.0
+text = "KEY_PTG"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="WideAspectText" type="Label" parent="." unique_id=445650834]
+offset_left = 812.0
+offset_top = 443.0
+offset_right = 1208.0
+offset_bottom = 492.0
+text = "Original (16:9)"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="StretchText" type="Label" parent="." unique_id=1227407559]
+offset_left = 812.0
+offset_top = 492.0
+offset_right = 1208.0
+offset_bottom = 541.0
+text = "KEY_STRETCH"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="UltrawideText" type="Label" parent="." unique_id=1343752125]
+offset_left = 812.0
+offset_top = 541.0
+offset_right = 1261.0
+offset_bottom = 590.0
+text = "KEY_ULTRAWIDE"
 label_settings = SubResource("LabelSettings_wpx5s")
 
 [node name="SpriteSelectionText" type="Label" parent="." unique_id=1197047806]
@@ -375,6 +506,14 @@ offset_bottom = 665.0
 text = "KEY_COMPARE"
 label_settings = SubResource("LabelSettings_lsq1j")
 
+[node name="ESPWarning" type="Label" parent="." unique_id=807805597]
+offset_top = 680.0
+offset_right = 1280.0
+offset_bottom = 697.0
+text = "La traduccion al español es parcial y puede contener errores como textos en el idioma original, hitboxes incorrectas, etc."
+label_settings = SubResource("LabelSettings_164u3")
+horizontal_alignment = 1
+
 [node name="FullscreenText" type="Label" parent="." unique_id=549169998]
 offset_left = 128.0
 offset_top = 272.0
@@ -398,6 +537,31 @@ offset_right = 765.0
 offset_bottom = 241.0
 text = "KEY_GAMESET"
 label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="DebugText" type="Label" parent="." unique_id=243103811]
+offset_left = 936.0
+offset_top = 192.0
+offset_right = 1253.0
+offset_bottom = 241.0
+text = "Debug"
+label_settings = SubResource("LabelSettings_wpx5s")
+
+[node name="UnlockEverythingText" type="Label" parent="." unique_id=2085412596]
+offset_left = 936.0
+offset_top = 280.0
+offset_right = 1253.0
+offset_bottom = 313.0
+text = "Unlock Everything"
+label_settings = SubResource("LabelSettings_a1e7k")
+
+[node name="DebugInfoText" type="Label" parent="." unique_id=1734793857]
+offset_left = 936.0
+offset_top = 234.0
+offset_right = 1253.0
+offset_bottom = 277.0
+text = "ⓘ You can toggle the debug info menu
+by pressing F2 on your keyboard."
+label_settings = SubResource("LabelSettings_7sgu4")
 
 [node name="ChronometerText" type="Label" parent="." unique_id=1343542843]
 offset_left = 480.0
@@ -511,11 +675,60 @@ offset_top = 321.0
 offset_right = 960.0
 offset_bottom = 368.0
 
+[node name="OGAspect" type="Button" parent="." unique_id=907415814]
+modulate = Color(1, 1, 1, 0)
+offset_left = 812.0
+offset_top = 443.0
+offset_right = 1201.0
+offset_bottom = 492.0
+
+[node name="StretchAspect" type="Button" parent="." unique_id=663960780]
+modulate = Color(1, 1, 1, 0)
+offset_left = 812.0
+offset_top = 492.0
+offset_right = 1179.0
+offset_bottom = 541.0
+
+[node name="UltrawideAspect" type="Button" parent="." unique_id=757538812]
+modulate = Color(1, 1, 1, 0)
+offset_left = 812.0
+offset_top = 541.0
+offset_right = 1256.0
+offset_bottom = 590.0
+
+[node name="EnglishLang" type="Button" parent="." unique_id=843536136]
+modulate = Color(1, 1, 1, 0)
+offset_left = 480.0
+offset_top = 512.0
+offset_right = 664.0
+offset_bottom = 552.0
+
+[node name="LengEspañol" type="Button" parent="." unique_id=2028325648]
+modulate = Color(1, 1, 1, 0)
+offset_left = 480.0
+offset_top = 560.0
+offset_right = 664.0
+offset_bottom = 600.0
+
+[node name="LingPortuguese" type="Button" parent="." unique_id=513420428]
+modulate = Color(1, 1, 1, 0)
+offset_left = 480.0
+offset_top = 616.0
+offset_right = 744.0
+offset_bottom = 656.0
+
+[node name="UnlockEverything" type="Button" parent="." unique_id=738217172]
+modulate = Color(1, 1, 1, 0)
+offset_left = 936.0
+offset_top = 280.0
+offset_right = 1240.0
+offset_bottom = 313.0
+
 [node name="ArrowPOSITIONS" type="Label" parent="." unique_id=557730696]
-offset_left = -384.0
-offset_top = 200.0
-offset_right = -94.0
-offset_bottom = 249.0
+offset_left = -1600.0
+offset_top = -48.0
+offset_right = -1310.0
+offset_bottom = 781.0
 text = "Fullscreen
 48x 272y
 windowed
@@ -913,6 +1126,9 @@ sprite_frames = SubResource("SpriteFrames_gg62q")
 autoplay = "default"
 centered = false
 
+[node name="Camera2D" type="Camera2D" parent="." unique_id=817027567]
+position = Vector2(640, 360)
+
 [connection signal="timeout" from="FreddyMenu/TwitchRest" to="FreddyMenu" method="_on_twitch_rest_timeout"]
 [connection signal="timeout" from="FreddyMenu/TwitchTime" to="FreddyMenu" method="_on_twitch_time_timeout"]
 [connection signal="timeout" from="FreddyMenu/Fade" to="FreddyMenu" method="_on_fade_timeout"]
@@ -944,6 +1160,25 @@ centered = false
 [connection signal="mouse_entered" from="PerspectiveToggle" to="." method="_on_perspective_toggle_mouse_entered"]
 [connection signal="mouse_exited" from="PerspectiveToggle" to="." method="_on_perspective_toggle_mouse_exited"]
 [connection signal="pressed" from="PerspectiveToggle" to="." method="_on_perspective_toggle_pressed"]
+[connection signal="mouse_entered" from="OGAspect" to="." method="_on_og_aspect_mouse_entered"]
+[connection signal="mouse_exited" from="OGAspect" to="." method="_on_og_aspect_mouse_exited"]
+[connection signal="pressed" from="OGAspect" to="." method="_on_og_aspect_pressed"]
+[connection signal="mouse_entered" from="StretchAspect" to="." method="_on_stretch_aspect_mouse_entered"]
+[connection signal="mouse_exited" from="StretchAspect" to="." method="_on_stretch_aspect_mouse_exited"]
+[connection signal="pressed" from="StretchAspect" to="." method="_on_stretch_aspect_pressed"]
+[connection signal="mouse_entered" from="UltrawideAspect" to="." method="_on_ultrawide_aspect_mouse_entered"]
+[connection signal="mouse_exited" from="UltrawideAspect" to="." method="_on_ultrawide_aspect_mouse_exited"]
+[connection signal="pressed" from="UltrawideAspect" to="." method="_on_ultrawide_aspect_pressed"]
+[connection signal="mouse_entered" from="EnglishLang" to="." method="_on_english_lang_mouse_entered"]
+[connection signal="mouse_exited" from="EnglishLang" to="." method="_on_english_lang_mouse_exited"]
+[connection signal="pressed" from="EnglishLang" to="." method="_on_english_lang_pressed"]
+[connection signal="mouse_entered" from="LengEspañol" to="." method="_on_leng_español_mouse_entered"]
+[connection signal="mouse_exited" from="LengEspañol" to="." method="_on_leng_español_mouse_exited"]
+[connection signal="pressed" from="LengEspañol" to="." method="_on_leng_español_pressed"]
+[connection signal="mouse_entered" from="LingPortuguese" to="." method="_on_ling_portuguese_mouse_entered"]
+[connection signal="mouse_exited" from="LingPortuguese" to="." method="_on_ling_portuguese_mouse_exited"]
+[connection signal="pressed" from="LingPortuguese" to="." method="_on_ling_portuguese_pressed"]
+[connection signal="pressed" from="UnlockEverything" to="." method="_on_unlock_everything_pressed"]
 [connection signal="mouse_entered" from="Unlocks/UnlocksExit" to="." method="_on_unlocks_exit_mouse_entered"]
 [connection signal="mouse_exited" from="Unlocks/UnlocksExit" to="." method="_on_unlocks_exit_mouse_exited"]
 [connection signal="pressed" from="Unlocks/UnlocksExit" to="." method="_on_unlocks_exit_pressed"]

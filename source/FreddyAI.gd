@@ -83,9 +83,10 @@ func PlayRandomLaugh():
 		Loc.KITCHEN:   TargetVolume = -6.0
 		Loc.RHALL:     TargetVolume = -4.0
 		Loc.RCORNER:   TargetVolume = -2.0
-		
-	ChosenLaugh.volume_db = TargetVolume
-	ChosenLaugh.play()
+		# finally some mental peace
+	ChosenLaugh.volume_db = TargetVolume # you simply fucking hate me don't you
+	ChosenLaugh.play() # yeah we all pretty much hate you certii
+	$FreddyRun.play()
 
 func ProcessDoor():
 	if Global.isRDoorOn == true:

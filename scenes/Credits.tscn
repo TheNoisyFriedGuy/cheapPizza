@@ -56,6 +56,17 @@ offset_right = 1280.0
 offset_bottom = 720.0
 color = Color(0, 0, 0, 1)
 
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1359387442]
+offset_left = -1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1107834410]
+offset_left = 1280.0
+offset_right = 2560.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)
+
 [node name="Label" type="Label" parent="." unique_id=81941026]
 offset_left = 64.0
 offset_top = 64.0
@@ -105,7 +116,7 @@ offset_left = 656.0
 offset_top = 448.0
 offset_right = 1184.0
 offset_bottom = 625.0
-text = "Technical FNaF - Misc. Help
+text = "Technical FNaF - Tech. Help
 
 PTAD Server - Also supporting!
 
@@ -149,5 +160,8 @@ autoplay = true
 [node name="bleep" type="AudioStreamPlayer" parent="." unique_id=660866652]
 stream = ExtResource("8_48346")
 autoplay = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1670945085]
+position = Vector2(640, 360)
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

@@ -3,7 +3,6 @@
 [ext_resource type="Texture2D" uid="uid://bx58gyx3putbt" path="res://sprites/19.png" id="1_eme2e"]
 [ext_resource type="Script" uid="uid://thplxjrk3530" path="res://source/CameraSpriteHandler.gd" id="1_qtdvn"]
 [ext_resource type="Texture2D" uid="uid://dutimlcnamiw5" path="res://sprites/83.png" id="1_tju58"]
-[ext_resource type="Shader" uid="uid://bwrg15sgvbea3" path="res://shaders/Add.gdshader" id="1_waybn"]
 [ext_resource type="Texture2D" uid="uid://b6n2ua50n4yyc" path="res://sprites/66.png" id="2_qtdvn"]
 [ext_resource type="Texture2D" uid="uid://ckg24s3bo6klt" path="res://sprites/12.png" id="2_t535q"]
 [ext_resource type="Texture2D" uid="uid://bdsbrsts4s1sh" path="res://sprites/48.png" id="3_7q6ji"]
@@ -101,6 +100,7 @@
 [ext_resource type="AudioStream" uid="uid://mkm5doeme7t3" path="res://sounds/garble2.wav" id="58_8typt"]
 [ext_resource type="AudioStream" uid="uid://ck6wtw7jkt2sv" path="res://sounds/garble3.wav" id="59_68bgj"]
 [ext_resource type="AudioStream" uid="uid://dbfxaafq14igk" path="res://sounds/OVEN-DRA_2_GEN-HDF18120.wav" id="60_8typt"]
+[ext_resource type="Texture2D" uid="uid://0trr30tga74" path="res://sprites/23.png" id="72_eim8t"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_dqevv"]
 animations = [{
@@ -108,7 +108,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("1_tju58")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Backstage",
 "speed": 5.0
 }, {
@@ -116,7 +116,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("3_dw7ul")
 }],
-"loop": true,
+"loop": 1,
 "name": &"BackstageBonnie",
 "speed": 5.0
 }, {
@@ -124,7 +124,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("4_2jspo")
 }],
-"loop": true,
+"loop": 1,
 "name": &"BackstageBonnieRare",
 "speed": 5.0
 }, {
@@ -132,7 +132,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("2_qtdvn")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Cove",
 "speed": 5.0
 }, {
@@ -140,7 +140,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("6_7rpax")
 }],
-"loop": true,
+"loop": 1,
 "name": &"CoveFoxyAlmost",
 "speed": 5.0
 }, {
@@ -148,7 +148,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_3lsbi")
 }],
-"loop": true,
+"loop": 1,
 "name": &"CoveFoxyOut",
 "speed": 5.0
 }, {
@@ -156,7 +156,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("8_7q06f")
 }],
-"loop": true,
+"loop": 1,
 "name": &"CoveFoxyPeeking",
 "speed": 5.0
 }, {
@@ -164,7 +164,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("3_7q6ji")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Dining",
 "speed": 5.0
 }, {
@@ -172,7 +172,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_cqhvg")
 }],
-"loop": true,
+"loop": 1,
 "name": &"DiningBonnie",
 "speed": 5.0
 }, {
@@ -180,7 +180,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("8_45y2n")
 }],
-"loop": true,
+"loop": 1,
 "name": &"DiningChica",
 "speed": 5.0
 }, {
@@ -188,7 +188,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("9_2hq7f")
 }],
-"loop": true,
+"loop": 1,
 "name": &"DiningFreddy",
 "speed": 5.0
 }, {
@@ -196,7 +196,7 @@ animations = [{
 "duration": 1.0,
 "texture": null
 }],
-"loop": true,
+"loop": 1,
 "name": &"Kitchen",
 "speed": 5.0
 }, {
@@ -204,7 +204,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("4_cer0b")
 }],
-"loop": true,
+"loop": 1,
 "name": &"LCorner",
 "speed": 5.0
 }, {
@@ -224,7 +224,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("9_xeo8d")
 }],
-"loop": true,
+"loop": 1,
 "name": &"LCornerBonnie",
 "speed": 5.0
 }, {
@@ -232,7 +232,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("5_eykjp")
 }],
-"loop": true,
+"loop": 1,
 "name": &"LHall",
 "speed": 5.0
 }, {
@@ -246,7 +246,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("5_eykjp")
 }],
-"loop": true,
+"loop": 1,
 "name": &"LHallBonnie",
 "speed": 30.0
 }, {
@@ -260,7 +260,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("5_eykjp")
 }],
-"loop": true,
+"loop": 1,
 "name": &"LHallFlickering",
 "speed": 30.0
 }, {
@@ -418,7 +418,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("46_ghorq")
 }],
-"loop": false,
+"loop": 0,
 "name": &"LHallFoxy",
 "speed": 30.0
 }, {
@@ -426,7 +426,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("6_0a4jy")
 }],
-"loop": true,
+"loop": 1,
 "name": &"RCorner",
 "speed": 5.0
 }, {
@@ -434,7 +434,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("17_2j4yr")
 }],
-"loop": true,
+"loop": 1,
 "name": &"RCornerChica",
 "speed": 5.0
 }, {
@@ -442,7 +442,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("19_04d3n")
 }],
-"loop": true,
+"loop": 1,
 "name": &"RCornerFreddy",
 "speed": 5.0
 }, {
@@ -450,7 +450,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_offh8")
 }],
-"loop": true,
+"loop": 1,
 "name": &"RHall",
 "speed": 5.0
 }, {
@@ -458,7 +458,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("19_nmp4f")
 }],
-"loop": true,
+"loop": 1,
 "name": &"RHallChica",
 "speed": 5.0
 }, {
@@ -466,7 +466,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("22_wygfd")
 }],
-"loop": true,
+"loop": 1,
 "name": &"RHallFreddy",
 "speed": 5.0
 }, {
@@ -474,7 +474,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("8_qitu3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Restrooms",
 "speed": 5.0
 }, {
@@ -482,7 +482,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("21_v31aw")
 }],
-"loop": true,
+"loop": 1,
 "name": &"RestroomsChica",
 "speed": 5.0
 }, {
@@ -490,7 +490,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("25_lgsng")
 }],
-"loop": true,
+"loop": 1,
 "name": &"RestroomsFreddy",
 "speed": 5.0
 }, {
@@ -498,7 +498,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("1_eme2e")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Stage",
 "speed": 5.0
 }, {
@@ -506,7 +506,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("19_ayww7")
 }],
-"loop": true,
+"loop": 1,
 "name": &"StageBonnie",
 "speed": 5.0
 }, {
@@ -514,7 +514,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("20_hs2vc")
 }],
-"loop": true,
+"loop": 1,
 "name": &"StageBonnieAndChica",
 "speed": 5.0
 }, {
@@ -522,7 +522,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("21_tffs7")
 }],
-"loop": true,
+"loop": 1,
 "name": &"StageChica",
 "speed": 5.0
 }, {
@@ -530,7 +530,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("26_2j4yr")
 }],
-"loop": true,
+"loop": 1,
 "name": &"StageNobody",
 "speed": 5.0
 }, {
@@ -538,7 +538,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("11_qtdvn")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Supply",
 "speed": 5.0
 }, {
@@ -546,20 +546,17 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("21_chltj")
 }],
-"loop": true,
+"loop": 1,
 "name": &"SupplyBonnie",
 "speed": 5.0
 }]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_557oi"]
 shader = ExtResource("12_qitu3")
-shader_parameter/zoom = 0.2
-shader_parameter/sharpness = 2.0
-shader_parameter/direction = Vector2(0, 1)
+shader_parameter/zoom = 250
+shader_parameter/smoothed = false
+shader_parameter/direction = Vector2(1, 0)
 shader_parameter/wrapping_mode = 0
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_g2ip2"]
-shader = ExtResource("1_waybn")
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_w3ffd"]
 animations = [{
@@ -588,7 +585,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("9_haxke")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 60.0
 }]
@@ -598,6 +595,9 @@ animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": null
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_eim8t")
 }, {
 "duration": 1.0,
 "texture": ExtResource("21_offh8")
@@ -617,7 +617,7 @@ animations = [{
 "duration": 1.0,
 "texture": null
 }],
-"loop": false,
+"loop": 0,
 "name": &"default",
 "speed": 30.0
 }]
@@ -626,12 +626,12 @@ animations = [{
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("13_tju58")
+"texture": ExtResource("14_qtdvn")
 }, {
 "duration": 1.0,
-"texture": ExtResource("14_qtdvn")
+"texture": ExtResource("13_tju58")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 2.0
 }, {
@@ -639,7 +639,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("13_tju58")
 }],
-"loop": true,
+"loop": 1,
 "name": &"notselected",
 "speed": 5.0
 }]
@@ -662,7 +662,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("28_i2yrd")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 1.0
 }]
@@ -749,7 +749,6 @@ texture = ExtResource("7_66hea")
 
 [node name="Static" type="AnimatedSprite2D" parent="." unique_id=191780232]
 modulate = Color(1, 1, 1, 0.5137255)
-material = SubResource("ShaderMaterial_g2ip2")
 position = Vector2(640, 360)
 sprite_frames = SubResource("SpriteFrames_w3ffd")
 autoplay = "default"
@@ -779,7 +778,9 @@ texture = ExtResource("12_hm3h1")
 [node name="Stage" type="AnimatedSprite2D" parent="CameraButtonSprites" unique_id=1741574842]
 position = Vector2(984, 355)
 sprite_frames = SubResource("SpriteFrames_hag6r")
+animation = &"notselected"
 autoplay = "notselected"
+frame_progress = 0.7764346
 
 [node name="170" type="Sprite2D" parent="CameraButtonSprites/Stage" unique_id=731955195]
 position = Vector2(-7, -1)
@@ -788,6 +789,8 @@ texture = ExtResource("15_7q6ji")
 [node name="Dining" type="AnimatedSprite2D" parent="CameraButtonSprites" unique_id=2128446970]
 position = Vector2(964, 412)
 sprite_frames = SubResource("SpriteFrames_hag6r")
+animation = &"notselected"
+autoplay = "notselected"
 
 [node name="171" type="Sprite2D" parent="CameraButtonSprites/Dining" unique_id=936594251]
 position = Vector2(-9, -2)
@@ -796,6 +799,8 @@ texture = ExtResource("16_cer0b")
 [node name="Backstage" type="AnimatedSprite2D" parent="CameraButtonSprites" unique_id=822777656]
 position = Vector2(857, 437)
 sprite_frames = SubResource("SpriteFrames_hag6r")
+animation = &"notselected"
+autoplay = "notselected"
 
 [node name="174" type="Sprite2D" parent="CameraButtonSprites/Backstage" unique_id=1733216167]
 position = Vector2(-7, 0)
@@ -804,6 +809,8 @@ texture = ExtResource("17_eykjp")
 [node name="Cove" type="AnimatedSprite2D" parent="CameraButtonSprites" unique_id=1409595797]
 position = Vector2(932, 489)
 sprite_frames = SubResource("SpriteFrames_hag6r")
+animation = &"notselected"
+autoplay = "notselected"
 
 [node name="177" type="Sprite2D" parent="CameraButtonSprites/Cove" unique_id=1217841361]
 position = Vector2(-8, -1)
@@ -812,6 +819,8 @@ texture = ExtResource("18_0a4jy")
 [node name="Restroom" type="AnimatedSprite2D" parent="CameraButtonSprites" unique_id=1488620740]
 position = Vector2(1196, 439)
 sprite_frames = SubResource("SpriteFrames_hag6r")
+animation = &"notselected"
+autoplay = "notselected"
 
 [node name="176" type="Sprite2D" parent="CameraButtonSprites/Restroom" unique_id=1685891274]
 position = Vector2(-8, -2)
@@ -820,6 +829,8 @@ texture = ExtResource("19_offh8")
 [node name="Kitchen" type="AnimatedSprite2D" parent="CameraButtonSprites" unique_id=1863661638]
 position = Vector2(1186, 570)
 sprite_frames = SubResource("SpriteFrames_hag6r")
+animation = &"notselected"
+autoplay = "notselected"
 
 [node name="175" type="Sprite2D" parent="CameraButtonSprites/Kitchen" unique_id=88875971]
 position = Vector2(-7, -1)
@@ -828,6 +839,8 @@ texture = ExtResource("20_qitu3")
 [node name="LHall" type="AnimatedSprite2D" parent="CameraButtonSprites" unique_id=93188396]
 position = Vector2(984, 605)
 sprite_frames = SubResource("SpriteFrames_hag6r")
+animation = &"notselected"
+autoplay = "notselected"
 
 [node name="172" type="Sprite2D" parent="CameraButtonSprites/LHall" unique_id=2066495281]
 position = Vector2(-8, -2)
@@ -836,6 +849,8 @@ texture = ExtResource("21_557oi")
 [node name="Supply" type="AnimatedSprite2D" parent="CameraButtonSprites" unique_id=865388697]
 position = Vector2(900, 587)
 sprite_frames = SubResource("SpriteFrames_hag6r")
+animation = &"notselected"
+autoplay = "notselected"
 
 [node name="168" type="Sprite2D" parent="CameraButtonSprites/Supply" unique_id=530322349]
 position = Vector2(-7, 0)
@@ -844,6 +859,8 @@ texture = ExtResource("22_fjlao")
 [node name="LCorner" type="AnimatedSprite2D" parent="CameraButtonSprites" unique_id=1560725973]
 position = Vector2(984, 645)
 sprite_frames = SubResource("SpriteFrames_hag6r")
+animation = &"notselected"
+autoplay = "notselected"
 
 [node name="165" type="Sprite2D" parent="CameraButtonSprites/LCorner" unique_id=124462379]
 position = Vector2(-8, -2)
@@ -852,6 +869,8 @@ texture = ExtResource("23_ji84w")
 [node name="RHall" type="AnimatedSprite2D" parent="CameraButtonSprites" unique_id=1165778677]
 position = Vector2(1089, 605)
 sprite_frames = SubResource("SpriteFrames_hag6r")
+animation = &"notselected"
+autoplay = "notselected"
 
 [node name="169" type="Sprite2D" parent="CameraButtonSprites/RHall" unique_id=1698862592]
 position = Vector2(-7, 0)
@@ -860,6 +879,8 @@ texture = ExtResource("24_7vst1")
 [node name="RCorner" type="AnimatedSprite2D" parent="CameraButtonSprites" unique_id=307293837]
 position = Vector2(1090, 646)
 sprite_frames = SubResource("SpriteFrames_hag6r")
+animation = &"notselected"
+autoplay = "notselected"
 
 [node name="173" type="Sprite2D" parent="CameraButtonSprites/RCorner" unique_id=385887888]
 position = Vector2(-8, -1)

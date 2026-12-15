@@ -29,6 +29,8 @@ func _ready() -> void:
 	Global.NightHour = 12
 
 func HandleStaticAIValues():
+	if Global.Night == 5 and Global.isOnNight7:
+		return
 	if Global.Night == 1:
 		Global.BonnieAILevel = 0
 		Global.ChicaAILevel = 0
@@ -59,5 +61,7 @@ func HandleStaticAIValues():
 		Global.ChicaAILevel = 12
 		Global.FreddyAILevel = 4
 		Global.FoxyAILevel = 6
+# Is there a way to add images i genuinely wanna add that one image of the nigga crying that chemical sends everytime
+# No
 func _on_timer_timeout() -> void:
 	get_tree().change_scene_to_file("res://scenes/LoadingScreen.tscn")

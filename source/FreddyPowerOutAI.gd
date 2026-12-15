@@ -6,7 +6,7 @@ var ForceStateTimeCounter: float = 0.0
 
 func _ready() -> void:
 	randomize()
-
+#TODO: please rewrite this logic i want to kill myself after programming this
 func _process(delta: float) -> void:
 	if Global.isPowerOut == true:
 		PowerOutTimeCounter += delta
